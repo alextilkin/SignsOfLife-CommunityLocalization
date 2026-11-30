@@ -1294,6 +1294,14 @@
       "DisplaySource": "Item:10058"
     },
     {
+      "Name": "Door Panel (Level 1)",
+      "DisplaySource": "Item:10118"
+    },
+    {
+      "Name": "Door Panel (Level 2)",
+      "DisplaySource": "Item:10119"
+    },
+    {
       "Name": "Double Jump Backpack",
       "DisplayName": "Double Jump Backpack"
     },
@@ -1547,6 +1555,10 @@
       "DisplayName": "Feast"
     },
     {
+      "Name": "Fertilizer Bag",
+      "DisplaySource": "Item:16027"
+    },
+    {
       "Name": "Firestarter",
       "DisplaySource": "Item:4014"
     },
@@ -1714,7 +1726,8 @@
       "DisplaySource": "Item:16009"
     },
     {
-      "Name": "Grav Lift"
+      "Name": "Grav Lift",
+      "DisplaySource": "Prefab:49"
     },
     {
       "Name": "Green Ominous Wand",
@@ -1760,8 +1773,7 @@
       "DisplaySource": "Prefab:203"
     },
     {
-      "Name": "Hangar Access Hatch Valve",
-      "DisplaySource": "Prefab:204"
+      "Name": "Hangar Access Hatch Valve"
     },
     {
       "Name": "Hangar Airlock Ceiling Vent"
@@ -1783,6 +1795,10 @@
     },
     {
       "Name": "Hangar Security Gate"
+    },
+    {
+      "Name": "Hatch Valve",
+      "DisplaySource": "Item:sol.hatch_valve"
     },
     {
       "Name": "Headband",
@@ -2948,7 +2964,8 @@
       "Name": "Pioneer Station Elevator Hatch"
     },
     {
-      "Name": "Pioneer Station Main Door"
+      "Name": "Pioneer Station Main Door",
+      "DisplaySource": "Prefab:341"
     },
     {
       "Name": "Pit Trap",
@@ -3194,7 +3211,8 @@
       "Name": "Reinforced Door (Level 1)"
     },
     {
-      "Name": "Reinforced Door (Level 2)"
+      "Name": "Reinforced Door (Level 2)",
+      "DisplaySource": "Prefab:19"
     },
     {
       "Name": "Reinforced Duglette Mound"
@@ -3835,6 +3853,10 @@
       "DisplaySource": "Item:16000"
     },
     {
+      "Name": "Laser Steel Turret",
+      "DisplaySource": "Item:16026"
+    },
+    {
       "Name": "Steel Wall",
       "DisplaySource": "Tile:761"
     },
@@ -4189,8 +4211,7 @@
       "DisplaySource": "Item:6115"
     },
     {
-      "Name": "Thumpgun",
-      "DisplaySource": "Item:6139"
+      "Name": "Thumpgun"
     },
     {
       "Name": "Thermothrower Charging Station",

@@ -183,7 +183,7 @@
         {
           "NumPieces": 2,
           "Effect": "energyovertime",
-          "EffectIntensity": 1
+          "EffectIntensity": 2
         },
         {
           "NumPieces": 4,
@@ -193,7 +193,7 @@
         {
           "NumPieces": 6,
           "Effect": "energyovertime",
-          "EffectIntensity": 2
+          "EffectIntensity": 1
         }
       ]
     },
@@ -1204,6 +1204,7 @@
     {
       "ItemType": "PUNCHER_PLATE_HELMET",
       "Name": "Puncher Plate Helmet",
+      "Set": "Plated Hide Set",
       "Description": "This helmet will turn you into a real hard-head.",
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 10,
@@ -1590,7 +1591,7 @@
       "Set": "Bronze Set",
       "Description": "Arm-guards made of a copper alloy formed by adding tin to the smelter.",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 4,
+      "DamageReductionFlat": 5,
       "Encumbrance": 8,
       "Category": "Arm Armor"
     },
@@ -1600,7 +1601,7 @@
       "Set": "Bronze Set",
       "Description": "Comfy and functional, who could ask for more to protect their feet?",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 4,
+      "DamageReductionFlat": 5,
       "Encumbrance": 8,
       "Category": "Boot Armor"
     },
@@ -1610,7 +1611,7 @@
       "Set": "Bronze Set",
       "Description": "Protect your fingers with these alloyed gauntlets.",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 4,
+      "DamageReductionFlat": 5,
       "Encumbrance": 8,
       "Category": "Glove Armor"
     },
@@ -1620,7 +1621,7 @@
       "Set": "Bronze Set",
       "Description": "A stylish helmet, inspired by a roman centurion.",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 4,
+      "DamageReductionFlat": 5,
       "Encumbrance": 8,
       "Category": "Helmet Armor"
     },
@@ -1630,7 +1631,7 @@
       "Set": "Bronze Set",
       "Description": "Leggings that offer increased protection over iron or copper.",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 5,
+      "DamageReductionFlat": 6,
       "Encumbrance": 14,
       "Category": "Leg Armor"
     },
@@ -1640,7 +1641,7 @@
       "Set": "Bronze Set",
       "Description": "This deftly designed armor offers superior protection compared to lesser metals.",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 5,
+      "DamageReductionFlat": 7,
       "Encumbrance": 14,
       "Category": "Torso Armor"
     },
@@ -2075,6 +2076,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 3.5,
       "Encumbrance": 14,
+      "Bonuses": [
+        {
+          "Effect": "resistfirepercent",
+          "EffectIntensity": 0.1
+        }
+      ],
       "Category": "Leg Armor"
     },
     {
@@ -2085,6 +2092,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 3.5,
       "Encumbrance": 14,
+      "Bonuses": [
+        {
+          "Effect": "resistfirepercent",
+          "EffectIntensity": 0.1
+        }
+      ],
       "Category": "Torso Armor"
     },
     {
@@ -2622,6 +2635,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 3,
       "Encumbrance": 8,
+      "Bonuses": [
+        {
+          "Effect": "resistcorrosivepercent",
+          "EffectIntensity": 0.03
+        }
+      ],
       "Category": "Arm Armor"
     },
     {
@@ -2632,6 +2651,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 3,
       "Encumbrance": 8,
+      "Bonuses": [
+        {
+          "Effect": "resistcorrosivepercent",
+          "EffectIntensity": 0.05
+        }
+      ],
       "Category": "Boot Armor"
     },
     {
@@ -2642,6 +2667,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 3,
       "Encumbrance": 8,
+      "Bonuses": [
+        {
+          "Effect": "resistcorrosivepercent",
+          "EffectIntensity": 0.03
+        }
+      ],
       "Category": "Glove Armor"
     },
     {
@@ -2652,6 +2683,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 3,
       "Encumbrance": 8,
+      "Bonuses": [
+        {
+          "Effect": "resistcorrosivepercent",
+          "EffectIntensity": 0.1
+        }
+      ],
       "Category": "Helmet Armor"
     },
     {
@@ -2662,6 +2699,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 4,
       "Encumbrance": 14,
+      "Bonuses": [
+        {
+          "Effect": "resistcorrosivepercent",
+          "EffectIntensity": 0.04
+        }
+      ],
       "Category": "Leg Armor"
     },
     {
@@ -2672,6 +2715,12 @@
       "DamageReductionPercent": 0,
       "DamageReductionFlat": 4,
       "Encumbrance": 14,
+      "Bonuses": [
+        {
+          "Effect": "resistcorrosivepercent",
+          "EffectIntensity": 0.05
+        }
+      ],
       "Category": "Torso Armor"
     },
     {
@@ -2754,8 +2803,8 @@
       "Set": "Titanium Set",
       "Description": "This armor is built using Titanium, and as a result it is light and strong.",
       "DamageReductionPercent": 0,
-      "DamageReductionFlat": 7,
-      "Encumbrance": 10,
+      "DamageReductionFlat": 10,
+      "Encumbrance": 6,
       "Category": "Torso Armor"
     },
     {

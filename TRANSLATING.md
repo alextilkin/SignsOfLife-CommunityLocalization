@@ -126,6 +126,11 @@ Keep these datapad tokens exactly; the game replaces them in shipped logs:
 
 Names such as **Stein**, **Hahn**, **Larry**, and **AGIS** stay as names.
 
+For datapad 79, translate `ClueHeader`, `ClueLineFormat`, and the values in
+`ClueLandmarks`. Keep the landmark keys and both placeholders in
+`ClueLineFormat`. `{0}` is the landmark direction and `{1}` is the name of the
+mining suit piece. You can reorder the placeholders to suit your language.
+
 ## Equipment and items
 
 **`InventoryItemData.json`** contains item names and descriptions. Rows use a
@@ -170,7 +175,8 @@ You can add a `DisplayName` in your locale if a recipe needs different wording
 from its result.
 
 Translate categories and adjusted-result labels as complete phrases, keeping
-`Key` unchanged. Recipe search uses only the displayed name.
+`Key` unchanged. Recipe search uses the displayed name and any `<searchAlias>`
+entries in the recipe XML. Modders can add aliases without changing `Name`.
 
 **`TileLocalization.json`** uses numeric tile `ID`. Translate `DisplayName`
 once for the block item and its matching inherited recipe. Keep the ID.
@@ -184,12 +190,11 @@ as Duglette, Kangit, Pindlebag, and Monstralorp should remain playful names.
 Preserve the absurdity of **Buff Mechington**. Xenoid Churl, Scout, Hound,
 and similar names describe roles within the xenoid faction.
 
-**`StaticPrefabRegistrationData.json`** uses `SaveName` and `SaveAliases` as
-identities. Translate supplied `Name`, `DisplayName`, `Description`,
-`CodexCategory`, `TooltipNameOverride`, `DescriptionsByState`, and
-`SpecificTooltips` text. If English `Name` and `DisplayName` are identical,
-a translated `Name` also supplies the display name unless you explicitly
-translate `DisplayName` differently.
+**`StaticPrefabRegistrationData.json`** uses `StaticPrefabType` for matching
+locale rows. Keep `StaticPrefabType`, `SaveName`, and `SaveAliases` unchanged.
+Translate `DisplayName` when the English reference provides it, otherwise
+translate `Name`. Also translate supplied `Description`, `CodexCategory`,
+`TooltipNameOverride`, `DescriptionsByState`, and `SpecificTooltips` text.
 
 **`RuntimeContentLocalization.json`** contains visible vanilla flora,
 structure, status, projectile, and unique equipment-effect prose. Keep

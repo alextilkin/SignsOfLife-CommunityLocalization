@@ -11,7 +11,7 @@ Use the English files here as a reference and put translated entries in a
 language pack. You can start with one line; untranslated entries stay in English
 in the game.
 
-This English snapshot targets **Signs of Life 1.1.5**. Check the version on the
+This English snapshot targets **Signs of Life 1.1.12**. Check the version on the
 game's main menu before testing your translation pack. Some text may be missing
 or different in older game versions.
 
@@ -56,7 +56,7 @@ and words correctly left the same as English may count as untranslated.
 
 <!-- coverage-table:start -->
 
-A field counts toward text coverage when it is non-empty and not a copy of English. Empty overlays stay English in-game. 8345 fields in this snapshot.
+A field counts toward text coverage when it is non-empty and not a copy of English. Empty overlays stay English in-game. 8392 fields in this snapshot.
 
 | Language | Pack | Text coverage |
 | --- | --- | ---: |

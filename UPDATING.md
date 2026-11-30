@@ -4,12 +4,16 @@ Check the target version in the [README](README.md) against the game's main
 menu. Keep editing the files in `locales/<code>/Config/`. The
 [English reference](english/Config/) is the source for wording and IDs.
 
-## Updating from 1.1.1 to 1.1.5
+## Updating from 1.1.5 to 1.1.12
 
-Start with the Workbench crafting labels and the new AGIS tutorial prompts.
-Review **Manual Hotbar Radial Type** and **Agis Notifications** in Settings.
-The [English change report](changes.md) also
-lists the new item, Codex, and crafting category text.
+- Start with the AGIS tutorial, respawn choices, and new inventory, hotbar,
+  and controller prompts. The [English change report](changes.md) also covers
+  the Fertilizer Bag and updated Codex text.
+- Translate the mining suit clues in datapad 79. Keep the landmark keys and
+  the `{0}` and `{1}` placeholders.
+- Remove prefab `Name` fields marked **Unused** and translate their existing
+  `DisplayName`. Remove the internal satchel text marked **Unused**. Keep the
+  Leather Satchel and Small Leather Pouch translations.
 
 ## Read the change report
 

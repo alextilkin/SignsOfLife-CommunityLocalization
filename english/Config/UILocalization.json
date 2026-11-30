@@ -1,5 +1,329 @@
 [
   {
+    "ID": "tutorial.locateLandingBackpack",
+    "Text": "Where is my backpack?"
+  },
+  {
+    "ID": "tutorial.objective.format",
+    "Text": "Objective · {0}"
+  },
+  {
+    "ID": "tutorial.objective.withControls",
+    "Text": "{0} ({1})"
+  },
+  {
+    "ID": "tutorial.objective.getOutOfBed",
+    "Text": "Get out of bed"
+  },
+  {
+    "ID": "tutorial.objective.takeBackpack",
+    "Text": "Put on your backpack"
+  },
+  {
+    "ID": "tutorial.objective.takeApple",
+    "Text": "Drag the apple into your backpack"
+  },
+  {
+    "ID": "tutorial.objective.eatApple",
+    "Text": "Eat the apple"
+  },
+  {
+    "ID": "tutorial.objective.getDressed",
+    "Text": "Get dressed"
+  },
+  {
+    "ID": "tutorial.apple.openBackpack",
+    "Text": "Open your backpack with [menukey] to put the apple on the hotbar."
+  },
+  {
+    "ID": "tutorial.apple.assignSlot",
+    "Text": "Hold [uiprimary] on the apple and drag it to the highlighted hotbar slot."
+  },
+  {
+    "ID": "tutorial.apple.selectManual",
+    "Text": "Select the highlighted hotbar slot ({0}) to hold the apple."
+  },
+  {
+    "ID": "tutorial.apple.selectFood",
+    "Text": "Select the highlighted Food slot ({0}) to hold the apple."
+  },
+  {
+    "ID": "tutorial.apple.chooseFood",
+    "Text": "Select the Food slot, then cycle its items ([itemcycle]) to choose the apple."
+  },
+  {
+    "ID": "tutorial.apple.chooseFoodRadial",
+    "Text": "Hold {0}, point at the apple in the Food menu, then release to hold it."
+  },
+  {
+    "ID": "tutorial.apple.fullHotbar",
+    "Text": "All hotbar slots are occupied. Press [secondary] on the apple in your backpack to hold it."
+  },
+  {
+    "ID": "tutorial.apple.eat",
+    "Text": "Press [primary] in the world to eat the apple."
+  },
+  {
+    "ID": "tutorial.apple.eatFromBackpack",
+    "Text": "Close your backpack ([menukey]), then press [primary] in the world to eat the apple."
+  },
+  {
+    "ID": "tutorial.dresser.equipAndMove",
+    "Text": "Press [secondary] on the clothes to put them on. Hold [uiprimary] on the edge of the container and drag to move it."
+  },
+  {
+    "ID": "tutorial.dresser.equipFromBackpack",
+    "Text": "Press [secondary] on the clothes in your backpack to put them on."
+  },
+  {
+    "ID": "tutorial.pouches.keyDescription",
+    "Text": "The Key Item Pouch holds story items like the Multipass. These items will not drop if you die."
+  },
+  {
+    "ID": "tutorial.pouches.craftingDescription",
+    "Text": "The Crafting Pouch collects crafting materials, including batteries."
+  },
+  {
+    "ID": "tutorial.pouches.blockDescription",
+    "Text": "The Block Pouch collects blocks you pick up."
+  },
+  {
+    "ID": "tutorial.pouches.equipBattery",
+    "Text": "Press [secondary] on the battery to equip it in your MEG."
+  },
+  {
+    "ID": "tutorial.meg.toggleFromHud",
+    "Text": "You can open and close your MEG tool's interface with this button"
+  },
+  {
+    "ID": "tutorial.equipment.open",
+    "Text": "Open Equipment ({0}) to inspect your gear."
+  },
+  {
+    "ID": "tutorial.equipment.openFromHud",
+    "Text": "Open Equipment from the HUD to inspect your gear."
+  },
+  {
+    "ID": "tutorial.equipment.openFromHudWithControl",
+    "Text": "Open Equipment from the HUD ({0}) to inspect your gear."
+  },
+  {
+    "ID": "tutorial.equipment.slots",
+    "Text": "Accessory slots are on the left, armor is in the middle, and clothing is on the right."
+  },
+  {
+    "ID": "tutorial.objective.takeMultipass",
+    "Text": "Collect the Multipass"
+  },
+  {
+    "ID": "tutorial.objective.talkToStein",
+    "Text": "Talk to Dr. Stein"
+  },
+  {
+    "ID": "tutorial.objective.installMeg",
+    "Text": "Install the MEG Tool in Outfitting"
+  },
+  {
+    "ID": "tutorial.objective.megDiagnostics",
+    "Text": "Complete MEG diagnostics"
+  },
+  {
+    "ID": "tutorial.objective.testLight",
+    "Text": "Test the wrist light"
+  },
+  {
+    "ID": "tutorial.objective.grabBattery",
+    "Text": "Grab the battery"
+  },
+  {
+    "ID": "tutorial.objective.equipMegBattery",
+    "Text": "Equip the battery"
+  },
+  {
+    "ID": "tutorial.objective.equipDigLaser",
+    "Text": "Equip the Dig Laser"
+  },
+  {
+    "ID": "tutorial.objective.digTestBlock",
+    "Text": "Break the test block"
+  },
+  {
+    "ID": "tutorial.objective.collectTestBlock",
+    "Text": "Collect the test block"
+  },
+  {
+    "ID": "tutorial.objective.equipTestBlock",
+    "Text": "Equip the test block"
+  },
+  {
+    "ID": "tutorial.objective.placeTestBlock",
+    "Text": "Place the test block"
+  },
+  {
+    "ID": "tutorial.objective.replaceTestBlock",
+    "Text": "Get a replacement test block"
+  },
+  {
+    "ID": "tutorial.objective.equipScanner",
+    "Text": "Equip the wrist scanner"
+  },
+  {
+    "ID": "tutorial.objective.scanChicken",
+    "Text": "Scan the chicken"
+  },
+  {
+    "ID": "tutorial.objective.talkToLarry",
+    "Text": "Talk to Larry in the hangar"
+  },
+  {
+    "ID": "tutorial.objective.preparePod",
+    "Text": "Prepare the landing pod"
+  },
+  {
+    "ID": "tutorial.objective.checkPodSystems",
+    "Text": "Check the pod systems"
+  },
+  {
+    "ID": "tutorial.objective.installHeatSink",
+    "Text": "Reinstall the heat sink"
+  },
+  {
+    "ID": "tutorial.objective.extinguishFire",
+    "Text": "Put out the fire"
+  },
+  {
+    "ID": "tutorial.objective.restorePodPower",
+    "Text": "Restore power to the landing pod"
+  },
+  {
+    "ID": "tutorial.objective.removePodCore",
+    "Text": "Remove the depleted power core from the pod"
+  },
+  {
+    "ID": "tutorial.objective.collectThermothrower",
+    "Text": "Collect the Thermothrower from the hangar supply room"
+  },
+  {
+    "ID": "tutorial.objective.collectPodCore",
+    "Text": "Pick up the power core"
+  },
+  {
+    "ID": "tutorial.objective.collectChargerCore",
+    "Text": "Retrieve the power core from the charger"
+  },
+  {
+    "ID": "tutorial.objective.chargePodCore",
+    "Text": "Charge the power core in the supply room"
+  },
+  {
+    "ID": "tutorial.objective.installChargedCore",
+    "Text": "Install the charged power core in the pod"
+  },
+  {
+    "ID": "tutorial.objective.meltAirlockIce",
+    "Text": "Melt the ice on the airlock"
+  },
+  {
+    "ID": "tutorial.thermothrower.ammoSwitch",
+    "Text": "Switch to {0}. Hold {1} with the Thermothrower equipped to open the ammo radial, or select it in your inventory and change ammo in Item Details."
+  },
+  {
+    "ID": "tutorial.thermothrower.ammoDetails",
+    "Text": "Select the Thermothrower in your inventory to open Item Details, then change its ammo to {0}."
+  },
+  {
+    "ID": "tutorial.objective.boardPod",
+    "Text": "Board the landing pod"
+  },
+  {
+    "ID": "tutorial.objective.closePodDoor",
+    "Text": "Close a pod door to lower a seat"
+  },
+  {
+    "ID": "tutorial.objective.reachAsteroid",
+    "Text": "Reach the asteroid"
+  },
+  {
+    "ID": "tutorial.objective.exitPod",
+    "Text": "Exit the landing pod"
+  },
+  {
+    "ID": "tutorial.objective.openPodCargo",
+    "Text": "Open the pod’s cargo hold"
+  },
+  {
+    "ID": "tutorial.objective.takeImagerParts",
+    "Text": "Take the Seismic Imager components"
+  },
+  {
+    "ID": "tutorial.objective.findImagerParts",
+    "Text": "Find the Seismic Imager components"
+  },
+  {
+    "ID": "tutorial.objective.buildImager",
+    "Text": "Build the Seismic Imager"
+  },
+  {
+    "ID": "tutorial.objective.placeImager",
+    "Text": "Place the Seismic Imager"
+  },
+  {
+    "ID": "tutorial.objective.waitForImager",
+    "Text": "Wait for the Seismic Imager to print"
+  },
+  {
+    "ID": "tutorial.objective.useImager",
+    "Text": "Use the Seismic Imager"
+  },
+  {
+    "ID": "tutorial.objective.clearImagerSpace",
+    "Text": "Clear space beside the Seismic Imager"
+  },
+  {
+    "ID": "tutorial.objective.waitForSeismicScan",
+    "Text": "Wait for the seismic scan"
+  },
+  {
+    "ID": "tutorial.objective.reachWreckage",
+    "Text": "Investigate the cave"
+  },
+  {
+    "ID": "tutorial.objective.scanWreckage",
+    "Text": "Scan the alien wreckage"
+  },
+  {
+    "ID": "tutorial.objective.finishWreckageScan",
+    "Text": "Review the wreckage scan"
+  },
+  {
+    "ID": "tutorial.objective.findMnemonic",
+    "Text": "Find the energy signal"
+  },
+  {
+    "ID": "tutorial.objective.takeMnemonic",
+    "Text": "Collect the Alien Mnemonic"
+  },
+  {
+    "ID": "tutorial.objective.findAltarCrystal",
+    "Text": "Find the glowing purple crystal"
+  },
+  {
+    "ID": "tutorial.objective.installAltarCrystal",
+    "Text": "Drag the crystal onto the altar"
+  },
+  {
+    "ID": "tutorial.objective.useAltar",
+    "Text": "Use the alien altar"
+  },
+  {
+    "ID": "tutorial.objective.waitForAltar",
+    "Text": "Wait for the altar"
+  },
+  {
+    "ID": "tutorial.objective.returnToPod",
+    "Text": "Return to the landing pod"
+  },
+  {
     "ID": "loadNotice.manualHotbarDefault",
     "Text": "Hey folks, quick update:\nWe re-worked the hotbars, and made the more traditional style hotbar the default.\nIf you preferred the automatic mode, you can switch back to it in the settings menu.\n"
   },
@@ -421,7 +745,35 @@
   },
   {
     "ID": "pause.dieRespawnConfirm",
-    "Text": "If you choose to respawn, you will drop your items and return to the closest respawner. Are you sure you want to do that?"
+    "Text": "Are you sure you want to die and respawn?"
+  },
+  {
+    "ID": "pause.dieRespawnDropConfirm",
+    "Text": "Respawning at a respawner will leave your items where you died. Do you want to continue?"
+  },
+  {
+    "ID": "respawn.choose",
+    "Text": "Choose where to respawn."
+  },
+  {
+    "ID": "respawn.destinationUnavailable",
+    "Text": "That respawn destination is no longer available."
+  },
+  {
+    "ID": "respawn.useXenolith",
+    "Text": "Respawn at Xenolith"
+  },
+  {
+    "ID": "respawn.useAlienTotem",
+    "Text": "Alien Totem"
+  },
+  {
+    "ID": "respawn.useRespawner",
+    "Text": "Use marked respawner"
+  },
+  {
+    "ID": "respawn.dropItemsAndUseRespawner",
+    "Text": "Drop items and use marked respawner"
   },
   {
     "ID": "pause.difficultySettings",
@@ -672,6 +1024,10 @@
     "Text": "Shadow Quality"
   },
   {
+    "ID": "settings.directLightingUpload",
+    "Text": "Direct Lighting Upload"
+  },
+  {
     "ID": "settings.backgroundQuality",
     "Text": "Background Quality"
   },
@@ -744,6 +1100,10 @@
     "Text": "Edge Peek"
   },
   {
+    "ID": "settings.edgePeek.whileHeld",
+    "Text": "While Held"
+  },
+  {
     "ID": "settings.autoPickup",
     "Text": "Auto Pickup"
   },
@@ -760,6 +1120,14 @@
     "Text": "Manual Hotbar Radial Type"
   },
   {
+    "ID": "settings.preventHotbarClickWithWeapons",
+    "Text": "Prevent Hotbar Click With Weapons"
+  },
+  {
+    "ID": "settings.preventScrollingSlots",
+    "Text": "Prevent Scrolling Slots"
+  },
+  {
     "ID": "opt.categories",
     "Text": "Categories"
   },
@@ -770,6 +1138,10 @@
   {
     "ID": "settings.inventoryLayout",
     "Text": "Inventory Layout"
+  },
+  {
+    "ID": "settings.inventoryOpensOnItemPickup",
+    "Text": "Inventory Opens on Item Pickup"
   },
   {
     "ID": "settings.energyWeaponsVsBlocks",
@@ -1164,6 +1536,30 @@
     "Text": "World Size"
   },
   {
+    "ID": "char.inventory.title",
+    "Text": "Choose Your Inventory Layout"
+  },
+  {
+    "ID": "char.inventory.gridless",
+    "Text": "Gridless Inventory"
+  },
+  {
+    "ID": "char.inventory.grid",
+    "Text": "Grid Inventory"
+  },
+  {
+    "ID": "char.inventory.freePlacement",
+    "Text": "Place items anywhere inside your backpack."
+  },
+  {
+    "ID": "char.inventory.fixedSlots",
+    "Text": "Arrange items in fixed slots."
+  },
+  {
+    "ID": "char.inventory.settingsHint",
+    "Text": "You can change at any time in the Interface Settings."
+  },
+  {
     "ID": "char.ratTail",
     "Text": "Rat Tail"
   },
@@ -1536,6 +1932,10 @@
     "Text": "Quick Slot {0}"
   },
   {
+    "ID": "bind.preventHotbarClickWhileHeld",
+    "Text": "Prevent Hotbar Click While Held"
+  },
+  {
     "ID": "bind.scrollUp",
     "Text": "Scroll Up"
   },
@@ -1876,6 +2276,10 @@
     "Text": "No description available."
   },
   {
+    "ID": "item.shieldBlockHint",
+    "Text": "You can bring up your shield by holding {0}."
+  },
+  {
     "ID": "item.purelyDecorative",
     "Text": "This item is purely decorative."
   },
@@ -1890,6 +2294,10 @@
   {
     "ID": "item.batteryCharge",
     "Text": "Battery Charge: [charge]/[capacity] ([percent]%)"
+  },
+  {
+    "ID": "grinder.requiresWorldPlacement",
+    "Text": "The Material Grinder only works when placed in the world."
   },
   {
     "ID": "crew.ops.title",
@@ -2237,7 +2645,7 @@
   },
   {
     "ID": "item.stat.armorPiercingPercent",
-    "Text": "Remaining Flat Armor Bypass: {0:0.###}%"
+    "Text": "Armor Piercing: {0:0.###}%"
   },
   {
     "ID": "item.stat.damagePerSecondRange",
@@ -4320,6 +4728,10 @@
     "Text": "Charge"
   },
   {
+    "ID": "interaction.openPortalToOsiris",
+    "Text": "Open portal to Osiris"
+  },
+  {
     "ID": "interaction.activate",
     "Text": "Activate"
   },
@@ -4350,6 +4762,10 @@
   {
     "ID": "interaction.connect",
     "Text": "Connect"
+  },
+  {
+    "ID": "interaction.satelliteUplink",
+    "Text": "Satellite Uplink"
   },
   {
     "ID": "interaction.play",
@@ -4476,6 +4892,10 @@
     "Text": "Install Signal Decoder"
   },
   {
+    "ID": "interaction.installHatchValve",
+    "Text": "Install Hatch Valve"
+  },
+  {
     "ID": "interaction.installMnemonic",
     "Text": "Insert Strange Gadget"
   },
@@ -4496,8 +4916,20 @@
     "Text": "Requires Signal Decoder"
   },
   {
+    "ID": "interaction.requiresHatchValve",
+    "Text": "Requires Hatch Valve"
+  },
+  {
     "ID": "interaction.requiresMnemonic",
     "Text": "Requires Strange Gadget"
+  },
+  {
+    "ID": "interaction.requiresAltarCrystal",
+    "Text": "Requires Glowing Purple Crystal"
+  },
+  {
+    "ID": "interaction.dragAltarCrystal",
+    "Text": "Drag the glowing purple crystal onto the altar"
   },
   {
     "ID": "interaction.standInScanPosition",
@@ -4530,6 +4962,10 @@
   {
     "ID": "controller.action.item",
     "Text": "Details · hold and move to drag"
+  },
+  {
+    "ID": "controller.action.pickUpWorldItem",
+    "Text": "Pick up · hold and move to drag"
   },
   {
     "ID": "controller.action.place",
@@ -5052,6 +5488,14 @@
     "Text": "{0}/{1} Change slot"
   },
   {
+    "ID": "keyboard.hint.changeItemSingle",
+    "Text": "{0} Change item"
+  },
+  {
+    "ID": "keyboard.hint.changeSlotSingle",
+    "Text": "{0} Change slot"
+  },
+  {
     "ID": "keyboard.hint.itemWheel",
     "Text": "Hold {0} for item wheel"
   },
@@ -5557,7 +6001,7 @@
   },
   {
     "ID": "item.stat.heatImpactDamage",
-    "Text": "Direct Impact Damage: {0:0.###} Energy"
+    "Text": "Direct Impact Damage: {0:0.###} Heat"
   },
   {
     "ID": "item.stat.heatBurnDamagePerSecond",
@@ -5706,5 +6150,9 @@
   {
     "ID": "craft.workbench.quantityOptions",
     "Text": "Batch options"
+  },
+  {
+    "ID": "map.beacon.xenoidPortstone",
+    "Text": "Alien Thing"
   }
 ]

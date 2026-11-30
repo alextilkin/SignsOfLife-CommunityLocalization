@@ -42,7 +42,12 @@ PROSE_TABLES = (
         ),
         ("DescriptionsByState", "SpecificTooltips"),
     ),
-    ("DatapadTextData.json", "ID", ("Title", "Category", "Text"), ()),
+    (
+        "DatapadTextData.json",
+        "ID",
+        ("Title", "Category", "Text", "ClueHeader", "ClueLineFormat"),
+        ("ClueLandmarks",),
+    ),
 )
 
 ARMOR_TABLE = "ArmorSetData.json"

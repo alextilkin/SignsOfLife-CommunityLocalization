@@ -192,8 +192,8 @@
   {
     "SaveName": ".700 Round",
     "Name": ".700 Round",
-    "MinDamage": 100,
-    "MaxDamage": 100,
+    "MinDamage": 85,
+    "MaxDamage": 85,
     "ArmorPiercingFlat": 50
   },
   {
