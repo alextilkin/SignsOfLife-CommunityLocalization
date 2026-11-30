@@ -333,7 +333,7 @@
     "ID": 65,
     "Title": "Hatch Handle (sorry)",
     "Category": "Pioneer Station Records",
-    "Text": "Hey folks, I had to take the handle off of this emergency hatch because some asshole stole the one in the pioneer station that goes to the reactor's cardinal grammeter. I left the other handle on the hatch so folks can get out of the mining area if the power goes out though, so it shouldn't trigger AGIS's OSHA violation routines.\n\nOnce I get the 3d printer operational again, I'll replace the handle. Sorry for the inconvenience.\n\n-Chief Engineer [ENGINEER]\n"
+    "Text": "Hey folks, I had to take the handle off of this emergency hatch because some asshole stole the one in the pioneer station that goes to the reactor's cardinal grammeter. I left the other handle on the hatch so folks can get out of the mining area if the power goes out though, so it shouldn't trigger AGIS's OSHA violation routines.\n\nOnce I get the drop hammer operational again, I'll replace the handle. Sorry for the inconvenience.\n\n-Chief Engineer [ENGINEER]\n"
   },
   {
     "ID": 66,
@@ -417,7 +417,34 @@
     "ID": 79,
     "Title": "Mining Suit Disposition",
     "Category": "Pioneer Station Records",
-    "Text": "I took the only remaining mining suit and hid the parts. In case I forget, I wrote them all down:\n\n(Locations are filled in when this world is generated.)"
+    "Text": "I took the only remaining mining suit and hid the parts. In case I forget, I wrote them all down:\n\n(Locations are filled in when this world is generated.)",
+    "ClueHeader": "I took the only remaining mining suit and hid the parts. In case I forget, I wrote them all down:",
+    "ClueLineFormat": "- {1}: {0}",
+    "ClueLandmarks": {
+      "pioneer_west_lab_cabinet": "Behind the cabinet in the west Pioneer lab wing",
+      "pioneer_lower_mid_desk": "Behind the lower mid desk in Pioneer Station",
+      "pioneer_communications_footlocker": "Behind the footlocker on the table below the Pioneer communications room",
+      "pioneer_communications_desk": "Behind the desk in the Pioneer communications room",
+      "pioneer_plant_armoire": "Behind the armoire with the green plant on top in the Pioneer barracks",
+      "pioneer_lower_bunk_armoire": "Behind the lower bunk armoire in the Pioneer barracks",
+      "pioneer_hab_office_desk": "Behind the hab office desk in Pioneer Station",
+      "pioneer_west_crew_armoire": "Behind the west crew armoire in the Pioneer barracks",
+      "pioneer_barracks_satchel": "Behind the satchel pouch in the Pioneer barracks",
+      "pioneer_east_crew_armoire": "Behind the east crew armoire in the Pioneer barracks",
+      "pioneer_jumpjet_desk": "Behind the desk to the left of the broken jumpjet in Pioneer engineering",
+      "pioneer_helmet_rack": "Behind the helmet rack near Pioneer engineering",
+      "pioneer_upper_east_locker": "Behind the upper east locker in Pioneer Station",
+      "pioneer_east_med_cabinet": "Behind the med cabinet in east Pioneer",
+      "mining_base_mid_wing_cabinet": "Behind the mid-wing cabinet at the Mining Base",
+      "mining_base_human_wing_ore_crate": "Behind the ore crate in the Mining Base human wing",
+      "mining_base_upper_hangar_shelf": "Behind the upper hangar shelf at the Mining Base",
+      "mining_base_mid_level_crate": "Behind the mid-level crate at the Mining Base",
+      "mining_base_lower_cabinet": "Behind the lower cabinet at the Mining Base",
+      "barrier_wall_upper_crate": "Behind the small crate in the Barrier Wall upper chamber",
+      "barrier_wall_lower_pouch": "Behind the pouch in the Barrier Wall lower vestibule",
+      "pioneer_east_quarters_dresser": "Behind the dresser in east Pioneer quarters",
+      "pioneer_east_dumpster": "Near the dumpster outside east Pioneer"
+    }
   },
   {
     "ID": 80,

@@ -101,6 +101,18 @@ class CatalogTests(unittest.TestCase):
             "DescriptionsByState.open", "DescriptionsByState.closed", "SpecificTooltips.open",
         })
 
+    def test_datapad_clues_use_stable_field_addresses(self):
+        table = "DatapadTextData.json"
+        fields = fields_for_table(table, [{
+            "ID": 79, "ClueHeader": "I hid the parts.", "ClueLineFormat": "- {1}: {0}",
+            "ClueLandmarks": {"pioneer_desk": "Behind the desk", "blank": "", "absent": None},
+        }])
+        self.assertEqual(fields, {
+            Address(table, "79", "ClueHeader"): "I hid the parts.",
+            Address(table, "79", "ClueLineFormat"): "- {1}: {0}",
+            Address(table, "79", "ClueLandmarks.pioneer_desk"): "Behind the desk",
+        })
+
     def test_armor_bonus_addresses_survive_reordering(self):
         data = {"Pieces": [
             {"Name": "legacy non-addressable", "Description": "not an overlay task"},
@@ -272,6 +284,9 @@ class CatalogTests(unittest.TestCase):
             ("UILocalization.json", [{"ID": "key", "Text": 1}]),
             ("DialogLocalization.json", [{"ID": True}]),
             ("DialogLocalization.json", [{"ID": "word"}]),
+            ("DatapadTextData.json", [{"ID": 79, "ClueLineFormat": []}]),
+            ("DatapadTextData.json", [{"ID": 79, "ClueLandmarks": []}]),
+            ("DatapadTextData.json", [{"ID": 79, "ClueLandmarks": {"desk": []}}]),
             ("InventoryItemData.json", [{"ItemID": 1, "Templates": []}]),
             ("InventoryItemData.json", [{"ItemID": 1, "DescriptionVariants": {}}]),
             ("InventoryItemData.json", [{"ItemID": 1, "DescriptionVariants": [{"ID": "full", "Name": []}]}]),

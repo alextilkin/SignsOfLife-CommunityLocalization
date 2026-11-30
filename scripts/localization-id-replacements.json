@@ -185,6 +185,240 @@
     },
     {
       "from": {
+        "table": "InventoryItemData.json",
+        "id": "3014",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3014",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3026",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3026",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3029",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3029",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3030",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3030",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3038",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3038",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3043",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3043",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3044",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3044",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3045",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3045",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3046",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3046",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3047",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3047",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3048",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3048",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3049",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3049",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3050",
+        "field": "Description"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
+        "table": "InventoryItemData.json",
+        "id": "3050",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This entry stores another object's contents. Its satchel text needs no translation."
+    },
+    {
+      "from": {
         "table": "TooltipLocalization.json",
         "id": "tooltip.EQUIPWINDOW_ENERGYGAIN.noBatteryCharge",
         "field": "Text"
@@ -1387,6 +1621,1095 @@
       },
       "to": null,
       "reason": "The old HOTBAR help topic was removed; there is no replacement topic."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_6",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_7",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_8",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_9",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_SURFACE_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_SURFACE_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_SURFACE_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_SURFACE_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_SURFACE_4",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_XENITE_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_XENITE_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_DECOR_XENITE_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_STORY_WEAKENED_WALL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_XENITE_GROWTH_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_XENITE_GROWTH_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_XENITE_GROWTH_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_XENITE_GROWTH_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_XENITE_GROWTH_4",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "ASTEROID_XENITE_GROWTH_5",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "DEAD_XENOID",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "HANGAR_ACCESS_HATCH_VALVE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "HYDROPONICS_CUBE_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "HYDROPONICS_CUBE_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "HYDROPONICS_CUBE_EMPTY",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "HYDROPONICS_PLANTER_TRAY_EMPTY",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "MEG_STATION_INSTALLER",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_BACKGROUND_VIEWPORT",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_CAFE_BAR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_CAFE_CEILING_LAMP",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_CAFE_WINDOW_LARGE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_CAFE_WINDOW_SMALL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_CEILING_LAMP",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_COMM_JUNCTION",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_ELEVATOR_CEILING_DECOR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_ELEVATOR_HATCH",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_GARAGE_DOOR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_GENERATOR_CORRODED_CEILING_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_GENERATOR_CORRODED_CEILING_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_GENERATOR_CORRODED_CEILING_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_HUB_DISPLAY",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_MAIN_DOOR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_RUINED_SECTION_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_RUINED_SECTION_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_RUINED_SECTION_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_RUINED_SECTION_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "PIONEER_VIEWPORT_LARGE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "SECURITY_LOCKDOWN_TERMINAL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_DOOR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_DOOR_WITH_PANEL_LARGE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_DOOR_WITH_PANEL_MEDIUM",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_DOOR_WITH_PANEL_SMALL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_GASPIPE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_ITEM_TERMINAL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_REINFORCED_DOOR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_REINFORCED_HORIZONTAL_DOOR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_REINFORCED_HORIZONTAL_DOOR_LEVEL_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_REINFORCED_HORIZONTAL_DOOR_LEVEL_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_RETINA_SCANNER",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_WINDOW_ROUND",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_WINDOW_SQUARE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_WINDOW_SQUARE_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TECH_WINDOW_SQUARE_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "THERMOTHROWER_CHARGING_STATION",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_CEILING_DECOR_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_CEILING_DECOR_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_CEILING_DECOR_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_CEILING_DECOR_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_OVERHANG_DECOR_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_OVERHANG_DECOR_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_OVERHANG_DECOR_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_UNDERHANG_DECOR_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "TORTOISE_WALL_SPIKES",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "VANDALIZED_HANGAR_ACCESS_HATCH",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_ACTIVATION_ALTAR",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_ARCHIVE_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_ARCHIVE_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_ARCHIVE_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_BIN",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_BIN_BROKEN",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_BIN_BROKEN_FLIPPED_VERT",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_BIN_FLIPPED_VERT",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_CORRIDOR_SUPPORT_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_CORRIDOR_SUPPORT_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_CORRIDOR_SUPPORT_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_FUEL_STALK_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_FUEL_STALK_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_FUEL_STALK_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_FUEL_STALK_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_FUEL_STALK_4",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_LEDGE_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_LEDGE_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_LEDGE_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_LEDGE_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_LEDGE_4",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_LEDGE_5",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_3",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_4",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_5",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_OVERGROWTH_6",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_PILLAR_LARGE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_PILLAR_MEDIUM",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_PILLAR_SMALL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_REFRESHMENT_POWDER",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CARRIER_REFRESHMENT_POWDER_XENOSTONE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_CORNER_DECOR_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_DOORWAY_DECOR_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_TRAVEL_NODE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_WAYPOINT_ROOM_HEAD_DECOR_ENTRY",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_WAYPOINT_ROOM_HEAD_DECOR_EXIT",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_WAYPOINT_ROOM_PEDESTAL_ENTRY",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOID_WAYPOINT_ROOM_PEDESTAL_EXIT",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_CRAWLER_SPAWNER_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_CRAWLER_SPAWNER_1",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_CRAWLER_SPAWNER_2",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_FUEL_STALK_0",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_PILLAR_FULL",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_PILLAR_RUINED_CEILING",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
+    },
+    {
+      "from": {
+        "table": "StaticPrefabRegistrationData.json",
+        "id": "XENOSTONE_TABLE_LARGE",
+        "field": "Name"
+      },
+      "to": null,
+      "reason": "This name identifies the prefab. Translate its existing DisplayName for the label shown in game."
     }
   ]
 }

@@ -21,6 +21,13 @@
     "Text": "Your installed capacitor determines how much energy you have immediate access to. The capacitor recharges over time using harvested ambient energy, but a charged battery installed in your MEG tool refills the capacitor much faster.\n\nTo recharge a battery, place it in a powered charging station."
   },
   {
+    "Key": "INTROCODEX",
+    "IsDefault": false,
+    "Category": "MEG Tool",
+    "Label": "Using the Codex",
+    "Text": "Open the Chicken scan notice to see its entry in Creatures. Creatures, Plants, and Structures record what you scan. Check a plant's description for any ingredient effects it lists for meals, potions, and salves.\n\nJournal tracks mission progress, Datapads stores the notes you've read, and Help keeps instructions you can revisit."
+  },
+  {
     "Key": "AGISHELP",
     "IsDefault": true,
     "Category": "Gameplay",
@@ -46,7 +53,7 @@
     "IsDefault": true,
     "Category": "MEG Tool",
     "Label": "Dig Tool",
-    "Text": "Your MEG tool comes equipped with a dig laser that is tuned to specific frequencies of light that allow it to dig through blocks. The digging power is limited by the quality of lens you have installed in your MEG tool, and the number of blocks that you can simultaneously dig can be increased by installing rubies.\n\nYou can dig with the wrist laser by equipping it and then pressing [primary] on blocks you can see in the world. You can press [worldsecondary] to dig blocks out of the background.\n\nYour wrist laser dig tool is accessible from the first slot on your hotbar, but it can also be found in the Key Items pouch."
+    "Text": "Equip the Dig Laser and hold [primary] on a foreground block within reach. Hold [worldsecondary] to dig a background block.\n\nSapphires extend the laser's reach. Better lenses let you dig denser materials. Rubies increase digging speed and let you dig more blocks at once. The laser draws energy from your capacitor, which recharges faster with a charged battery in your MEG tool.\n\nYour wrist laser dig tool is accessible from the first slot on your hotbar, but it can also be found in the Key Items pouch."
   },
   {
     "Key": "INVENTORY",

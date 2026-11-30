@@ -353,8 +353,8 @@
   },
   {
     "ID": 72,
-    "Normal": "You must holster ({0}) your equipped equipment to pick that up.",
-    "Robot": "In order to acquire that object, you must unequip ({0}) your current equipment."
+    "Normal": "Holster your equipment ({0}) to pick that up.",
+    "Robot": "Holster your current equipment ({0}) to acquire that object."
   },
   {
     "ID": 73,
@@ -1145,7 +1145,7 @@
   },
   {
     "ID": 237,
-    "Normal": "You can @EQUIP@ food by pressing [secondary] on it in your inventory, and you can @USE@ something you have equipped by pressing [primary]."
+    "Normal": "Select food on your @HOTBAR@, or press [secondary] on it in your backpack. Then press [primary] in the world to eat it."
   },
   {
     "ID": 238,
@@ -1157,7 +1157,7 @@
   },
   {
     "ID": 240,
-    "Normal": "You can @EQUIP CLOTHING@ by pressing [secondary] on it, and you can manage your equipment using the @EQUIPMENT MENU@."
+    "Normal": "Press [secondary] on clothing in the open @DRESSER@ to put it on. You can also manage it from the @EQUIPMENT MENU@."
   },
   {
     "ID": 241,
@@ -1329,11 +1329,11 @@
   },
   {
     "ID": 283,
-    "Normal": "Replace the block you just removed. Aim at the dropped @TEST BLOCK@ and hold [grablaserkey] to collect it."
+    "Normal": "Aim at the dropped @TEST BLOCK@ and hold [grablaserkey] to collect it."
   },
   {
     "ID": 284,
-    "Normal": "Open your inventory ([menukey]) and press [secondary] on the @TEST BLOCK@ in the @BLOCK POUCH@. Aim at the outlined empty space and hold [primary] to place it."
+    "Normal": "Press [secondary] on the @TEST BLOCK@ in your inventory to equip it. Aim at the outlined space and hold [primary] to replace the block you removed."
   },
   {
     "ID": 285,
@@ -1353,7 +1353,7 @@
   },
   {
     "ID": 289,
-    "Normal": "You can change the ammo in your inventory or by holding [reloadkey] to open the ammo radial menu."
+    "Normal": "With the Thermothrower equipped, hold [reloadkey] to open the @AMMO RADIAL MENU@. You can also press [uiprimary] on the Thermothrower in your inventory and change ammo in its @DETAILS@."
   },
   {
     "ID": 290,
@@ -1361,7 +1361,7 @@
   },
   {
     "ID": 291,
-    "Normal": "You can change the ammo by holding [reloadkey] to open the @AMMO RADIAL MENU@."
+    "Normal": "With the Thermothrower equipped, hold [reloadkey] to open the @AMMO RADIAL MENU@. You can also press [uiprimary] on the Thermothrower in your inventory and change ammo in its @DETAILS@."
   },
   {
     "ID": 292,
@@ -1473,7 +1473,7 @@
   },
   {
     "ID": 319,
-    "Normal": "You can @CHANGE THE AMMO@ on the @THERMOTHROWER@ from @CRYO CELLS@ to @HEAT CELLS@ by @LEFT CLICKING@ on the item in your inventory, which will open its @DETAILS@."
+    "Normal": "With the Thermothrower equipped, hold [reloadkey] to open the @AMMO RADIAL MENU@. You can also press [uiprimary] on the Thermothrower in your inventory to open its @DETAILS@. Select @HEAT CELLS@ in either menu."
   },
   {
     "ID": 320,
@@ -1481,7 +1481,7 @@
   },
   {
     "ID": 321,
-    "Normal": "Just @OPEN THE SIDE DOOR@ and @SIT IN A CHAIR@ to start the launch sequence."
+    "Normal": "Open one side door and leave the other closed. @SIT IN A CHAIR@ to start the launch sequence."
   },
   {
     "ID": 322,
@@ -1517,7 +1517,7 @@
   },
   {
     "ID": 330,
-    "Normal": "I want you to get to the asteroid, see what you can find and then return to me for @DEBRIEFING@."
+    "Normal": "First, go to @OUTFITTING@ to install your @MEG TOOL@. Then head to the asteroid, see what you can find and return to me for @DEBRIEFING@."
   },
   {
     "ID": 331,
@@ -1569,11 +1569,11 @@
   },
   {
     "ID": 343,
-    "Normal": "You can open the @LANDING POD@ by @RIGHT CLICKING@ the @OPEN BUTTON@ on the side."
+    "Normal": "You can open the @LANDING POD@ by pressing [worldsecondary] on the @OPEN BUTTON@ on the side."
   },
   {
     "ID": 344,
-    "Normal": "Just @RIGHT CLICK@ to sit on a @CHAIR@ and I'll begin the launch sequence."
+    "Normal": "Press [worldsecondary] on a @CHAIR@ and I'll begin the launch sequence."
   },
   {
     "ID": 345,
@@ -3225,6 +3225,14 @@
     "Normal": "Go back to old Osiris"
   },
   {
+    "ID": 804,
+    "Normal": "The carrier's power is off. Pick up the crystal that dropped from the @FLOW CONTROL@."
+  },
+  {
+    "ID": 805,
+    "Normal": "Head back to the @CARRIER XENOLITH@ and activate it to open a portal to Osiris."
+  },
+  {
     "ID": 769,
     "Normal": "You may need to get rid of that strange totem before those hound can survive in here."
   },
@@ -3242,15 +3250,15 @@
   },
   {
     "ID": 773,
-    "Normal": "Aim at the @TEST BLOCK@ and hold [primary] until it breaks."
+    "Normal": "Aim at the @TEST BLOCK@ and hold [primary] until it breaks. Move closer if the block is out of reach."
   },
   {
     "ID": 774,
-    "Normal": "Open your inventory ([menukey]) and press [secondary] on the @TEST BLOCK@ in the @BLOCK POUCH@."
+    "Normal": "Press [secondary] on the @TEST BLOCK@ in your inventory to equip it."
   },
   {
     "ID": 775,
-    "Normal": "Aim at the outlined space and hold [primary] to place the @TEST BLOCK@."
+    "Normal": "Aim at the outlined space and hold [primary] to replace the @TEST BLOCK@ you removed."
   },
   {
     "ID": 776,
@@ -3267,5 +3275,151 @@
   {
     "ID": 779,
     "Normal": "Aim at the chicken and hold [primary] until the scan completes."
+  },
+  {
+    "ID": 810,
+    "Normal": "Open the landing pod's @STORAGE@ ([worldsecondary])."
+  },
+  {
+    "ID": 811,
+    "Normal": "Drag the @SEISMIC IMAGER COMPONENTS@ into your inventory with [uiprimary]."
+  },
+  {
+    "ID": 812,
+    "Normal": "Aim at the dropped @SEISMIC IMAGER COMPONENTS@ and hold [grablaserkey] to collect them."
+  },
+  {
+    "ID": 813,
+    "Normal": "I can't find any @SEISMIC IMAGER COMPONENTS@ nearby."
+  },
+  {
+    "ID": 814,
+    "Normal": "Open @BUILD@ ([buildkey]) and look under [projectslabel] for [imagerrecipe]. You can also enter that name in [searchlabel]."
+  },
+  {
+    "ID": 815,
+    "Normal": "Choose @BUILD IN WORLD@ ([uiprimary]) to prepare the Seismic Imager."
+  },
+  {
+    "ID": 816,
+    "Normal": "Place the @SEISMIC IMAGER@ on open ground with [primary]. Leave room to stand on its left."
+  },
+  {
+    "ID": 817,
+    "Normal": "The @SEISMIC IMAGER@ is printing."
+  },
+  {
+    "ID": 818,
+    "Normal": "Use the @SEISMIC IMAGER@ ([worldsecondary]) to scan the ground."
+  },
+  {
+    "ID": 819,
+    "Normal": "Clear the standing space to the left of the @SEISMIC IMAGER@."
+  },
+  {
+    "ID": 820,
+    "Normal": "Wait for the @SEISMIC IMAGER@ results."
+  },
+  {
+    "ID": 821,
+    "Normal": "Open @BUILD@ from the HUD and look under [projectslabel] for [imagerrecipe]. You can also enter that name in [searchlabel]."
+  },
+  {
+    "ID": 822,
+    "Normal": "Move closer to bring the @TEST BLOCK@ within reach."
+  },
+  {
+    "ID": 823,
+    "Normal": "Hold [uiprimary] on the apple and drag it into your backpack."
+  },
+  {
+    "ID": 824,
+    "Normal": "Hold [uiprimary] on the Multipass and drag it into your backpack."
+  },
+  {
+    "ID": 825,
+    "Normal": "Open your backpack ([menukey]) and press [secondary] on the clothes to put them on."
+  },
+  {
+    "ID": 826,
+    "Normal": "Open your inventory ([menukey]), then press [secondary] on the @TEST BLOCK@ to equip it."
+  },
+  {
+    "ID": 827,
+    "Normal": "Select the @TEST BLOCK@ in hotbar slot [testblockslot]."
+  },
+  {
+    "ID": 828,
+    "Normal": "Select the @TEST BLOCK@ in hotbar slot [testblockslot] ([testblockslotcontrol])."
+  },
+  {
+    "ID": 829,
+    "Normal": "Open @BUILD@ and select [campfirerecipe] under [projectslabel]. Gather the sticks and rocks shown in the recipe, then build it on open ground."
+  },
+  {
+    "ID": 830,
+    "Normal": "Open the container holding the @SEISMIC IMAGER COMPONENTS@ and move them into your backpack."
+  },
+  {
+    "ID": 831,
+    "Normal": "Open the @LANDING POD@ cargo hatch with [worldsecondary] for replacement @SEISMIC IMAGER COMPONENTS@."
+  },
+  {
+    "ID": 835,
+    "Normal": "The @PIONEER STATION@ transponder signal is west of the crash site."
+  },
+  {
+    "ID": 836,
+    "Normal": "It looks like the reactor was torn to shit by something."
+  },
+  {
+    "ID": 837,
+    "Normal": "My scans indicate it is missing 3 critical components."
+  },
+  {
+    "ID": 838,
+    "Normal": "@Beryllium Sphere@\n@Hypercapacitor@\n@Stabilizer Plate@"
+  },
+  {
+    "ID": 839,
+    "Normal": "I've added some beacons to your map with the possible locations of the parts."
+  },
+  {
+    "ID": 840,
+    "Normal": "Open your inventory ([menukey]) and press [secondary] on the diagnostic battery to equip it in your MEG."
+  },
+  {
+    "ID": 841,
+    "Normal": "My scans indicate the missing component is nearby. I've added a beacon for it to your map."
+  },
+  {
+    "ID": 842,
+    "Normal": "Your fingers don't look broken, so you should still be able to switch between items by pressing the appropriate button on your HUD. You can also press [secondary] on an item in your backpack to hold it.",
+    "Robot": "Your fingers appear to be functioning normally, so you should be able to switch between items by using the appropriate button on your HUD. You can also press [secondary] on an item in your backpack to hold it."
+  },
+  {
+    "ID": 843,
+    "Normal": "The @ITEM HOTBAR@ is now in @AUTOMATIC@ mode, which means the slots are automatically filled by items in your @INVENTORY@ and they are sorted into convenient categories. Use a category's radial menu to choose an item, or press [secondary] on it in your backpack.",
+    "Robot": "The @ITEM HOTBAR@ is now operating in @AUTOMATIC@ mode. Items in your @INVENTORY@ will be automatically sorted and arranged into categories. Use a category's radial menu to choose an item, or press [secondary] on it in your backpack."
+  },
+  {
+    "ID": 844,
+    "Normal": "Before we go too far, let's try the Satellite Uplink on the Comms Computer back at Pioneer Station. Look for the satellite dish icon on the screen."
+  },
+  {
+    "ID": 845,
+    "Normal": "We seem to have respawned at a strange alien pedestal."
+  },
+  {
+    "ID": 846,
+    "Normal": "It seemed to deactivate when we spawned, I guess it only works once..."
+  },
+  {
+    "ID": 847,
+    "Normal": "My scans indicate there is a weak block in the floor of that boss room."
+  },
+  {
+    "ID": 848,
+    "Normal": "Try getting that big guy to smash the block with his club."
   }
 ]

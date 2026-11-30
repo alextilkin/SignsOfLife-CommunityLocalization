@@ -1540,7 +1540,7 @@
         "Complexity":  4,
         "Name":  "Silver Ingot",
         "AutoOrganizeString":  "crafting",
-        "Description":  "A solid bar of Silver.",
+        "Description":  "A solid bar of silver.",
         "Category":  "materials"
     },
     {
@@ -1661,7 +1661,7 @@
     {
         "ItemID":  3010,
         "Complexity":  0,
-        "Name":  "Key Item Satchel",
+        "Name":  "Key Item Pouch",
         "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
@@ -1689,8 +1689,6 @@
     {
         "ItemID":  3014,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
@@ -1777,8 +1775,6 @@
     {
         "ItemID":  3026,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
@@ -1799,15 +1795,11 @@
     {
         "ItemID":  3029,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3030,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
@@ -1849,8 +1841,6 @@
     {
         "ItemID":  3038,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
@@ -1884,57 +1874,41 @@
     {
         "ItemID":  3043,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3044,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3045,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3046,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3047,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3048,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3049,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
         "ItemID":  3050,
         "Complexity":  1,
-        "Name":  "Leather Satchel",
-        "Description":  "A tidy leather satchel, whose primary purpose is to carry various goods.",
         "Category":  "Container"
     },
     {
@@ -4007,6 +3981,18 @@
         "Category":  "Placeable"
     },
     {
+        "ItemID":  10118,
+        "Complexity":  2,
+        "Name":  "Door Panel (Level 1)",
+        "Category":  "Placeable"
+    },
+    {
+        "ItemID":  10119,
+        "Complexity":  2,
+        "Name":  "Door Panel (Level 2)",
+        "Category":  "Placeable"
+    },
+    {
         "ItemID":  10059,
         "Complexity":  2,
         "Description":  "A terminal used for upgrading standard-issue multi-passes.",
@@ -4766,7 +4752,7 @@
         "Complexity":  4,
         "Name":  "Bornite Ore",
         "AutoOrganizeString":  "excavator",
-        "Description":  "Also known as \nPeacock Ore\n, this multi-colored ore can be further refined into Bornite Ingots.",
+        "Description":  "Also known as \nPeacock Ore\n, this multi-colored ore can be further refined into bornite ingots.",
         "Category":  "materials"
     },
     {
@@ -5089,6 +5075,13 @@
         "Category":  "Gadget"
     },
     {
+        "ItemID":  16027,
+        "Complexity":  1,
+        "Name":  "Fertilizer Bag",
+        "Description":  "Doubles the growth rate of compatible young plants, such as corn stalks, apple trees, and bustnut bushes, for one hour. Contains ten sprinkles.",
+        "Category":  "Gadget"
+    },
+    {
         "ItemID":  16010,
         "Complexity":  4,
         "Category":  "Melee"
@@ -5200,6 +5193,13 @@
         "Name":  "Ninja Rope",
         "Description":  "A throwable rope with a hook for climbing and swinging.",
         "Category":  "Gadget"
+    },
+    {
+        "ItemID":  16026,
+        "Complexity":  6,
+        "Name":  "Laser Steel Turret",
+        "Description":  "A deployable sentry that fires laser pulses at hostiles. Runs on an installed battery and cannot be picked up while deployed.",
+        "Category":  "Container"
     },
     {
         "ItemID":  17000,
@@ -8210,7 +8210,7 @@
         "Complexity":  5,
         "Name":  "Titanium Ingot",
         "AutoOrganizeString":  "crafting",
-        "Description":  "This is an ingot of Titanium. It is an extremely strong and light metal."
+        "Description":  "This is an ingot of titanium. It is an extremely strong and light metal."
     },
     {
         "ItemID":  "sol.titanium_ore",
@@ -8730,5 +8730,11 @@
         "Complexity":  3,
         "Name":  "Xenotech Torso",
         "Description":  "Articulated xenotech chest plating. Lighter than stone, alive with residual power."
+    },
+    {
+        "ItemID":  "sol.hatch_valve",
+        "Complexity":  3,
+        "Name":  "Hatch Valve",
+        "Description":  "A replacement for the missing top handle on a vandalized access hatch."
     }
 ]

@@ -2,7 +2,6 @@
   {
     "StaticPrefabType": "TECH_REINFORCED_DOOR",
     "SaveName": "Tech Reinforced Door",
-    "Name": "Tech Reinforced Door",
     "DisplayName": "Reinforced Door",
     "Description": "That is a high-tech steel reinforced door. It can be opened and closed with nearby security panels.",
     "CodexCategory": "Human Doors"
@@ -26,12 +25,11 @@
     "SaveName": "Campfire",
     "Name": "Campfire",
     "Description": "A pile of sticks and stones that can provide heat and light. It can be used to cook food and make bricks.",
-    "CodexCategory": "Metal Refining"
+    "CodexCategory": "Cooking"
   },
   {
     "StaticPrefabType": "TECH_DOOR",
     "SaveName": "Tech Sliding Door",
-    "Name": "Tech Sliding Door",
     "DisplayName": "Sliding Door",
     "Description": "That is a high-tech steel reinforced door.",
     "CodexCategory": "Human Doors"
@@ -70,7 +68,6 @@
   {
     "StaticPrefabType": "PIONEER_COMM_JUNCTION",
     "SaveName": "Pioneer Comm Junction",
-    "Name": "Pioneer Comm Junction",
     "DisplayName": "Comm Console",
     "Description": "That is a communication junction. It can be used to contact ships within the solar system. It can also store holographic messages for later playback. It is useless without a power supply.",
     "CodexCategory": "Human Technology"
@@ -85,7 +82,6 @@
   {
     "StaticPrefabType": "TECH_GASPIPE",
     "SaveName": "Tech Gaspipe",
-    "Name": "Tech Gaspipe",
     "DisplayName": "Gas Pipe",
     "Description": "A metal gaspipe.",
     "CodexCategory": "Human Decoration"
@@ -100,7 +96,6 @@
   {
     "StaticPrefabType": "SECURITY_LOCKDOWN_TERMINAL",
     "SaveName": "Security Lockdown Terminal",
-    "Name": "Security Lockdown Terminal",
     "DisplayName": "Lockdown Terminal",
     "Description": "Allows someone to activate or deactivate security in an area.",
     "CodexCategory": "Human Technology"
@@ -108,7 +103,6 @@
   {
     "StaticPrefabType": "TECH_REINFORCED_HORIZONTAL_DOOR",
     "SaveName": "Tech Reinforced Horizontal Door",
-    "Name": "Tech Reinforced Horizontal Door",
     "DisplayName": "Reinforced Hatch",
     "Description": "That is a high-tech steel reinforced door. It can be opened and closed with nearby security panels.",
     "CodexCategory": "Human Doors"
@@ -130,7 +124,6 @@
   {
     "StaticPrefabType": "TECH_REINFORCED_HORIZONTAL_DOOR_LEVEL_1",
     "SaveName": "Tech Reinforced Horizontal Door (Level 1)",
-    "Name": "Tech Reinforced Horizontal Door (Level 1)",
     "DisplayName": "Reinforced Hatch (Level 1)",
     "Description": "That is a high-tech steel reinforced door. It can be opened and closed with nearby security panels.",
     "CodexCategory": "Human Doors"
@@ -138,7 +131,6 @@
   {
     "StaticPrefabType": "TECH_REINFORCED_HORIZONTAL_DOOR_LEVEL_2",
     "SaveName": "Tech Reinforced Horizontal Door (Level 2)",
-    "Name": "Tech Reinforced Horizontal Door (Level 2)",
     "DisplayName": "Reinforced Hatch (Level 2)",
     "Description": "That is a high-tech steel reinforced door. It can be opened and closed with nearby security panels.",
     "CodexCategory": "Human Doors"
@@ -181,7 +173,6 @@
   {
     "StaticPrefabType": "TECH_ITEM_TERMINAL",
     "SaveName": "Tech Item Terminal",
-    "Name": "Tech Item Terminal",
     "DisplayName": "Secure Item Terminal",
     "Description": "A secure housing that protects items from unauthorized access.",
     "CodexCategory": "Human Technology"
@@ -349,7 +340,7 @@
     "StaticPrefabType": "GRAV_LIFT",
     "SaveName": "Grav Lift",
     "Name": "Grav Lift",
-    "Description": "A device that uses electricity to neutralize gravity through a series of highly realistic and plausible mechanisms.",
+    "Description": "A device that uses electricity to neutralize gravity through a series of highly realistic and plausible mechanisms. Requires an active power reactor on the map to function.",
     "CodexCategory": "Human Technology"
   },
   {
@@ -445,7 +436,6 @@
   {
     "StaticPrefabType": "XENOID_CORNER_DECOR_0",
     "SaveName": "Xenoid Corner Decor 0",
-    "Name": "Xenoid Corner Decor 0",
     "DisplayName": "Xenoid Corner Statue",
     "Description": "That is some sort of strange statue.",
     "CodexCategory": "Alien Decoration"
@@ -453,7 +443,6 @@
   {
     "StaticPrefabType": "XENOID_DOORWAY_DECOR_0",
     "SaveName": "Xenoid Doorway Decor 0",
-    "Name": "Xenoid Doorway Decor 0",
     "DisplayName": "Xenoid Doorway Statue",
     "Description": "That is some sort of strange statue.",
     "CodexCategory": "Alien Decoration"
@@ -462,7 +451,7 @@
     "StaticPrefabType": "XENOSTONE_PILLAR",
     "SaveName": "Xenostone Pillar",
     "Name": "Xenostone Pillar",
-    "Description": "A metal door that automatically opens when players are near.",
+    "Description": "A piece of alien architecture.",
     "CodexCategory": "Alien Architecture"
   },
   {
@@ -475,7 +464,6 @@
   {
     "StaticPrefabType": "XENOSTONE_PILLAR_FULL",
     "SaveName": "Xenostone Pillar Full",
-    "Name": "Xenostone Pillar Full",
     "DisplayName": "Xenostone Pillar",
     "Description": "A decorative pillar composed of an unknown material that my scans cannot penetrate.",
     "CodexCategory": "Alien Architecture"
@@ -483,7 +471,6 @@
   {
     "StaticPrefabType": "XENOSTONE_PILLAR_RUINED_CEILING",
     "SaveName": "Xenostone Pillar Ruined Ceiling",
-    "Name": "Xenostone Pillar Ruined Ceiling",
     "DisplayName": "Ruined Xenostone Pillar",
     "Description": "A decorative pillar composed of an unknown material that my scans cannot penetrate.",
     "CodexCategory": "Alien Architecture"
@@ -499,14 +486,14 @@
     "StaticPrefabType": "RUINED_SEAL_DOOR",
     "SaveName": "Ruined Seal Door",
     "Name": "Ruined Seal Door",
-    "Description": "This seems to be some kind of bunker door composed of an unknown material. It looks weak, and may be damaged by explosions.",
+    "Description": "This seems to be a vertical seal door composed of an unknown material. It looks weak, and may be damaged by explosions.",
     "CodexCategory": "Alien Architecture"
   },
   {
     "StaticPrefabType": "RUINED_BUNKER_DOOR",
     "SaveName": "Ruined Bunker Door",
     "Name": "Ruined Bunker Door",
-    "Description": "This seems to be some kind of bunker door composed of an unknown material. It looks weak, and may be damaged by explosions.",
+    "Description": "This seems to be a horizontal bunker hatch composed of an unknown material. It looks weak, and may be damaged by explosions.",
     "CodexCategory": "Alien Architecture"
   },
   {
@@ -541,7 +528,8 @@
     "StaticPrefabType": "DUGLETTE_MOUND",
     "SaveName": "Duglette Mound",
     "Name": "Duglette Mound",
-    "Description": "A mound that houses weird little creatures."
+    "Description": "A mound that houses weird little creatures.",
+    "CodexCategory": "Creature Den"
   },
   {
     "StaticPrefabType": "DARK_DUGLETTE_MOUND",
@@ -574,74 +562,65 @@
   {
     "StaticPrefabType": "TORTOISE_CEILING_DECOR_0",
     "SaveName": "Tortoise Ceiling Decor 0",
-    "Name": "Tortoise Ceiling Decor 0",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_CEILING_DECOR_1",
     "SaveName": "Tortoise Ceiling Decor 1",
-    "Name": "Tortoise Ceiling Decor 1",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_CEILING_DECOR_2",
     "SaveName": "Tortoise Ceiling Decor 2",
-    "Name": "Tortoise Ceiling Decor 2",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_CEILING_DECOR_3",
     "SaveName": "Tortoise Ceiling Decor 3",
-    "Name": "Tortoise Ceiling Decor 3",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_OVERHANG_DECOR_0",
     "SaveName": "Tortoise Overhang Decor 0",
-    "Name": "Tortoise Overhang Decor 0",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_OVERHANG_DECOR_1",
     "SaveName": "Tortoise Overhang Decor 1",
-    "Name": "Tortoise Overhang Decor 1",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_OVERHANG_DECOR_2",
     "SaveName": "Tortoise Overhang Decor 2",
-    "Name": "Tortoise Overhang Decor 2",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_UNDERHANG_DECOR_0",
     "SaveName": "Tortoise Underhang Decor 0",
-    "Name": "Tortoise Underhang Decor 0",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_WALL_SPIKES",
     "SaveName": "Tortoise Wall Spikes",
-    "Name": "Tortoise Wall Spikes",
     "DisplayName": "Spiky Growth",
     "Description": "A chunk of compacted dirt embedded with sharp spikes.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "TORTOISE_EGG_CLUTCH",
@@ -655,42 +634,42 @@
     "SaveName": "Duglette Twig 0",
     "Name": "Twig Decoration",
     "Description": "Some kind of decoration made of sticks and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_TWIG_1",
     "SaveName": "Duglette Twig 1",
     "Name": "Twig Decoration",
     "Description": "Some kind of decoration made of sticks and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_TWIG_2",
     "SaveName": "Duglette Twig 2",
     "Name": "Twig Decoration",
     "Description": "Some kind of decoration made of sticks and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_TWIG_3",
     "SaveName": "Duglette Twig 3",
     "Name": "Twig Decoration",
     "Description": "Some kind of decoration made of sticks and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_TOTEM",
     "SaveName": "Duglette Totem",
     "Name": "Duglette Totem",
     "Description": "A decorative wooden structure.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_WOOD_BUNDLE",
     "SaveName": "Duglette Wood Bundle",
     "Name": "Duglette Wood Bundle",
     "Description": "A bundle of logs tied together with some cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DEAD_TORTOISE",
@@ -702,7 +681,6 @@
   {
     "StaticPrefabType": "TECH_RETINA_SCANNER",
     "SaveName": "Tech Retina Scanner",
-    "Name": "Tech Retina Scanner",
     "DisplayName": "Retina Scanner",
     "Description": "That is a biometric facial analysis device. It will activate nearby doors if it detects the right person's face.",
     "CodexCategory": "Human Technology"
@@ -712,7 +690,7 @@
     "SaveName": "Duglette Grass 0",
     "Name": "Bundle of Grass",
     "Description": "A bundle of grass tied with some fabric.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_BARRICADE",
@@ -726,42 +704,42 @@
     "SaveName": "Duglette Trap Log 0",
     "Name": "Log Decoration",
     "Description": "Some sort of decoration made of logs and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_LOG_TRAP_1",
     "SaveName": "Duglette Trap Log 1",
     "Name": "Log Decoration",
     "Description": "Some sort of decoration made of logs and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_STONE_TRAP_0",
     "SaveName": "Duglette Trap Stone 0",
     "Name": "Hanging Stone",
     "Description": "A chunk of stone hung with some cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_STONE_TRAP_1",
     "SaveName": "Duglette Trap Stone 1",
     "Name": "Hanging Stone",
     "Description": "A chunk of stone hung with some cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_WALL_SHELF_0",
     "SaveName": "Duglette Wall Shelf 0",
     "Name": "Decorative Shelf",
     "Description": "A decorative shelf made of wood and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "DUGLETTE_WALL_SHELF_1",
     "SaveName": "Duglette Wall Shelf 1",
     "Name": "Decorative Shelf",
     "Description": "A decorative shelf made of wood and cloth.",
-    "CodexCategory": "Makeshift Decorations"
+    "CodexCategory": "Makeshift Decoration"
   },
   {
     "StaticPrefabType": "SATELLITE_RELAY",
@@ -794,7 +772,6 @@
   {
     "StaticPrefabType": "XENOID_BIN_BROKEN",
     "SaveName": "Xenoid Bin Broken",
-    "Name": "Xenoid Bin Broken",
     "DisplayName": "Broken Xenoid Bin Decoration",
     "Description": "This strange alien device seems to be purely decorative. It seems to be damaged or broken.",
     "CodexCategory": "Alien Decoration"
@@ -802,7 +779,6 @@
   {
     "StaticPrefabType": "XENOID_BIN",
     "SaveName": "Xenoid Bin",
-    "Name": "Xenoid Bin",
     "DisplayName": "Xenoid Bin Decoration",
     "Description": "This strange alien device seems to be purely decorative.",
     "CodexCategory": "Alien Decoration"
@@ -810,7 +786,6 @@
   {
     "StaticPrefabType": "XENOID_WAYPOINT_ROOM_PEDESTAL_EXIT",
     "SaveName": "Xenoid Waypoint Room Pedestal Exit",
-    "Name": "Xenoid Waypoint Room Pedestal Exit",
     "DisplayName": "Xenoid Curved Decoration",
     "Description": "This device appears to be more than just decorative, but its purpose is unclear.",
     "CodexCategory": "Alien Technology"
@@ -818,7 +793,6 @@
   {
     "StaticPrefabType": "XENOID_WAYPOINT_ROOM_PEDESTAL_ENTRY",
     "SaveName": "Xenoid Waypoint Room Pedestal Entry",
-    "Name": "Xenoid Waypoint Room Pedestal Entry",
     "DisplayName": "Xenoid Pedestal Decoration",
     "Description": "This is some sort of pedestal.",
     "CodexCategory": "Alien Technology"
@@ -826,7 +800,6 @@
   {
     "StaticPrefabType": "XENOID_WAYPOINT_ROOM_HEAD_DECOR_EXIT",
     "SaveName": "Xenoid Waypoint Room Head Decor Exit",
-    "Name": "Xenoid Waypoint Room Head Decor Exit",
     "DisplayName": "Xenoid Head Statue",
     "Description": "This is some kind of decorative statue.",
     "CodexCategory": "Alien Statue"
@@ -834,7 +807,6 @@
   {
     "StaticPrefabType": "XENOID_WAYPOINT_ROOM_HEAD_DECOR_ENTRY",
     "SaveName": "Xenoid Waypoint Room Head Decor Entry",
-    "Name": "Xenoid Waypoint Room Head Decor Entry",
     "DisplayName": "Xenoid Head Statue",
     "Description": "This is some kind of decorative statue.",
     "CodexCategory": "Alien Statue"
@@ -842,7 +814,6 @@
   {
     "StaticPrefabType": "XENOID_BIN_FLIPPED_VERT",
     "SaveName": "Xenoid Bin Flipped Vert",
-    "Name": "Xenoid Bin Flipped Vert",
     "DisplayName": "Xenoid Bin Decoration",
     "Description": "This strange alien device seems to be purely decorative.",
     "CodexCategory": "Alien Decoration"
@@ -850,7 +821,6 @@
   {
     "StaticPrefabType": "XENOID_BIN_BROKEN_FLIPPED_VERT",
     "SaveName": "Xenoid Bin Broken Flipped Vert",
-    "Name": "Xenoid Bin Broken Flipped Vert",
     "DisplayName": "Broken Xenoid Bin Decoration",
     "Description": "This strange alien device seems to be purely decorative. It seems to be damaged or broken.",
     "CodexCategory": "Alien Decoration"
@@ -894,7 +864,7 @@
     "StaticPrefabType": "XENOID_CARRIER_POD_PORT",
     "SaveName": "Xenoid Carrier Pod Port",
     "Name": "Xenoid Carrier Pod Port",
-    "Description": "This appears to be a port that is used to transfer alien alien deployment pods to their launch location.",
+    "Description": "This appears to be a port that is used to transfer alien deployment pods to their launch location.",
     "CodexCategory": "Alien Technology"
   },
   {
@@ -977,7 +947,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_0",
     "SaveName": "Overgrowth 0",
-    "Name": "Overgrowth 0",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -985,7 +954,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_1",
     "SaveName": "Overgrowth 1",
-    "Name": "Overgrowth 1",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -993,7 +961,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_2",
     "SaveName": "Overgrowth 2",
-    "Name": "Overgrowth 2",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1001,7 +968,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_3",
     "SaveName": "Overgrowth 3",
-    "Name": "Overgrowth 3",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1009,7 +975,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_4",
     "SaveName": "Overgrowth 4",
-    "Name": "Overgrowth 4",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1017,7 +982,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_5",
     "SaveName": "Overgrowth 5",
-    "Name": "Overgrowth 5",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1025,7 +989,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_OVERGROWTH_6",
     "SaveName": "Overgrowth 6",
-    "Name": "Overgrowth 6",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1040,7 +1003,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_CORRIDOR_SUPPORT_0",
     "SaveName": "Corridor Support 0",
-    "Name": "Corridor Support 0",
     "DisplayName": "Corridor Support",
     "Description": "This is some sort of structural support composed of unknown materials.",
     "CodexCategory": "Alien Architecture"
@@ -1048,7 +1010,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_CORRIDOR_SUPPORT_1",
     "SaveName": "Corridor Support 1",
-    "Name": "Corridor Support 1",
     "DisplayName": "Corridor Support",
     "Description": "This is some sort of structural support composed of unknown materials.",
     "CodexCategory": "Alien Architecture"
@@ -1056,7 +1017,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_CORRIDOR_SUPPORT_2",
     "SaveName": "Corridor Support 2",
-    "Name": "Corridor Support 2",
     "DisplayName": "Corridor Support",
     "Description": "This is some sort of structural support composed of unknown materials.",
     "CodexCategory": "Alien Architecture"
@@ -1064,7 +1024,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_PILLAR_SMALL",
     "SaveName": "Carrier Pillar Small",
-    "Name": "Carrier Pillar Small",
     "DisplayName": "Small Xenoid Pillar",
     "Description": "This is some sort of structural support composed of unknown materials.",
     "CodexCategory": "Alien Architecture"
@@ -1072,7 +1031,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_PILLAR_MEDIUM",
     "SaveName": "Carrier Pillar Medium",
-    "Name": "Carrier Pillar Medium",
     "DisplayName": "Medium Xenoid Pillar",
     "Description": "This is some sort of structural support composed of unknown materials.",
     "CodexCategory": "Alien Architecture"
@@ -1080,7 +1038,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_PILLAR_LARGE",
     "SaveName": "Carrier Pillar Large",
-    "Name": "Carrier Pillar Large",
     "DisplayName": "Large Xenoid Pillar",
     "Description": "This is some sort of structural support composed of unknown materials.",
     "CodexCategory": "Alien Architecture"
@@ -1130,7 +1087,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_LEDGE_0",
     "SaveName": "Overgrowth Ledge 0",
-    "Name": "Overgrowth Ledge 0",
     "DisplayName": "Xenoid Carrier Ledge",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1138,7 +1094,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_LEDGE_1",
     "SaveName": "Overgrowth Ledge 1",
-    "Name": "Overgrowth Ledge 1",
     "DisplayName": "Xenoid Carrier Ledge",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1146,7 +1101,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_LEDGE_2",
     "SaveName": "Overgrowth Ledge 2",
-    "Name": "Overgrowth Ledge 2",
     "DisplayName": "Xenoid Carrier Ledge",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1154,7 +1108,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_LEDGE_3",
     "SaveName": "Overgrowth Ledge 3",
-    "Name": "Overgrowth Ledge 3",
     "DisplayName": "Xenoid Carrier Ledge",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1162,7 +1115,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_LEDGE_4",
     "SaveName": "Overgrowth Ledge 4",
-    "Name": "Overgrowth Ledge 4",
     "DisplayName": "Xenoid Carrier Ledge",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1170,7 +1122,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_LEDGE_5",
     "SaveName": "Overgrowth Ledge 5",
-    "Name": "Overgrowth Ledge 5",
     "DisplayName": "Xenoid Carrier Ledge",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1178,7 +1129,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_FUEL_STALK_0",
     "SaveName": "Overgrowth Fuel Stalk 0",
-    "Name": "Overgrowth Fuel Stalk 0",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1186,7 +1136,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_FUEL_STALK_1",
     "SaveName": "Overgrowth Fuel Stalk 1",
-    "Name": "Overgrowth Fuel Stalk 1",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1194,7 +1143,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_FUEL_STALK_2",
     "SaveName": "Overgrowth Fuel Stalk 2",
-    "Name": "Overgrowth Fuel Stalk 2",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1202,7 +1150,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_FUEL_STALK_3",
     "SaveName": "Overgrowth Fuel Stalk 3",
-    "Name": "Overgrowth Fuel Stalk 3",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1210,7 +1157,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_FUEL_STALK_4",
     "SaveName": "Overgrowth Fuel Stalk 4",
-    "Name": "Overgrowth Fuel Stalk 4",
     "DisplayName": "Xenoid Overgrowth",
     "Description": "This is some kind of rocky growth emerging from the surrounding material.",
     "CodexCategory": "Alien Overgrowth"
@@ -1259,7 +1205,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_REFRESHMENT_POWDER",
     "SaveName": "Carrier Refreshment Powder",
-    "Name": "Carrier Refreshment Powder",
     "DisplayName": "Strange Powder",
     "Description": "This is some kind of alien container full of a strange, refreshing smelling powder.",
     "CodexCategory": "Alien Technology"
@@ -1422,7 +1367,7 @@
     "SaveName": "Supply Room Display",
     "Name": "Supply Room Display",
     "Description": "This is a display used during the MEG tool diagnostics system.",
-    "CodexCategory": "Hephaestus Decorations"
+    "CodexCategory": "Hephaestus Decoration"
   },
   {
     "StaticPrefabType": "RAG_PILE",
@@ -1434,7 +1379,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_6",
     "SaveName": "Asteroid Decor 6",
-    "Name": "Asteroid Decor 6",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1442,7 +1386,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_7",
     "SaveName": "Asteroid Decor 7",
-    "Name": "Asteroid Decor 7",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1450,7 +1393,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_8",
     "SaveName": "Asteroid Decor 8",
-    "Name": "Asteroid Decor 8",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1458,7 +1400,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_9",
     "SaveName": "Asteroid Decor 9",
-    "Name": "Asteroid Decor 9",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1466,7 +1407,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_XENITE_0",
     "SaveName": "Asteroid Decor Xenite 0",
-    "Name": "Asteroid Decor Xenite 0",
     "DisplayName": "Crystal Outcropping",
     "Description": "A rocky outcropping with some crystals embedded within it.",
     "CodexCategory": "Asteroid Environmental"
@@ -1474,7 +1414,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_XENITE_1",
     "SaveName": "Asteroid Decor Xenite 1",
-    "Name": "Asteroid Decor Xenite 1",
     "DisplayName": "Crystal Outcropping",
     "Description": "A rocky outcropping with some crystals embedded within it.",
     "CodexCategory": "Asteroid Environmental"
@@ -1482,7 +1421,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_XENITE_2",
     "SaveName": "Asteroid Decor Xenite 2",
-    "Name": "Asteroid Decor Xenite 2",
     "DisplayName": "Crystal Outcropping",
     "Description": "A rocky outcropping with some crystals embedded within it.",
     "CodexCategory": "Asteroid Environmental"
@@ -1497,7 +1435,6 @@
   {
     "StaticPrefabType": "HANGAR_ACCESS_HATCH_VALVE",
     "SaveName": "Hangar Access Hatch Valve",
-    "Name": "Hangar Access Hatch Valve",
     "DisplayName": "Hangar Hatch Valve",
     "Description": "That is a valve used for opening a nearby access hatch.",
     "CodexCategory": "Doors"
@@ -1505,7 +1442,6 @@
   {
     "StaticPrefabType": "ASTEROID_STORY_WEAKENED_WALL",
     "SaveName": "Asteroid Story Weakened Wall",
-    "Name": "Asteroid Story Weakened Wall",
     "DisplayName": "Weakened Wall",
     "Description": "This seems to be some kind of rock wall with a strange glowing bit of material inside.",
     "CodexCategory": "Asteroid Environmental"
@@ -1513,7 +1449,6 @@
   {
     "StaticPrefabType": "XENOID_ACTIVATION_ALTAR",
     "SaveName": "Xenoid Activation Altar",
-    "Name": "Xenoid Activation Altar",
     "DisplayName": "Alien Altar?",
     "Description": "My scans cannot deduce the purpose or composition of this device. There are 2 conspicuous slots, but their purpose is also unknown.",
     "CodexCategory": "Alien Technology"
@@ -1528,7 +1463,6 @@
   {
     "StaticPrefabType": "TECH_DOOR_WITH_PANEL_SMALL",
     "SaveName": "Tech Door With Panel Small",
-    "Name": "Tech Door With Panel Small",
     "DisplayName": "Small Security Door",
     "Description": "That is a high-tech steel reinforced door that opens when the panel on the side is used.",
     "CodexCategory": "Human Doors"
@@ -1536,7 +1470,6 @@
   {
     "StaticPrefabType": "TECH_DOOR_WITH_PANEL_MEDIUM",
     "SaveName": "Tech Door With Panel Medium",
-    "Name": "Tech Door With Panel Medium",
     "DisplayName": "Medium Security Door",
     "Description": "That is a high-tech steel reinforced door that opens when the panel on the side is used.",
     "CodexCategory": "Human Doors"
@@ -1544,7 +1477,6 @@
   {
     "StaticPrefabType": "TECH_DOOR_WITH_PANEL_LARGE",
     "SaveName": "Tech Door With Panel Large",
-    "Name": "Tech Door With Panel Large",
     "DisplayName": "Large Security Door",
     "Description": "That is a high-tech steel reinforced door that opens when the panel on the side is used.",
     "CodexCategory": "Human Doors"
@@ -1575,7 +1507,7 @@
     "SaveName": "Hangar Airlock Ceiling Vent",
     "Name": "Hangar Airlock Ceiling Vent",
     "Description": "This is a vent used in an airlock.",
-    "CodexCategory": "Doors"
+    "CodexCategory": "Utility"
   },
   {
     "StaticPrefabType": "TECHNICIAN_LARRY",
@@ -1587,7 +1519,6 @@
   {
     "StaticPrefabType": "THERMOTHROWER_CHARGING_STATION",
     "SaveName": "Thermothrower Charging Station",
-    "Name": "Thermothrower Charging Station",
     "DisplayName": "Thermothrower Charger",
     "Description": "This is a charging station for the Thermothrower. Requires a fully powered reactor in the general proximity to function.",
     "CodexCategory": "Hephaestus Technology"
@@ -1614,7 +1545,6 @@
   {
     "StaticPrefabType": "HYDROPONICS_PLANTER_TRAY_EMPTY",
     "SaveName": "Hydroponics Empty Planter Tray",
-    "Name": "Hydroponics Empty Planter Tray",
     "DisplayName": "Empty Planter Tray",
     "Description": "This is an empty tray used for growing plants."
   },
@@ -1639,21 +1569,18 @@
   {
     "StaticPrefabType": "HYDROPONICS_CUBE_0",
     "SaveName": "Hydroponics Growth Cube 0",
-    "Name": "Hydroponics Growth Cube 0",
     "DisplayName": "Hydroponic Growth Cube",
     "Description": "This is a device used for growing plants hydroponically."
   },
   {
     "StaticPrefabType": "HYDROPONICS_CUBE_1",
     "SaveName": "Hydroponics Growth Cube 1",
-    "Name": "Hydroponics Growth Cube 1",
     "DisplayName": "Hydroponic Growth Cube",
     "Description": "This is a device used for growing plants hydroponically."
   },
   {
     "StaticPrefabType": "HYDROPONICS_CUBE_EMPTY",
     "SaveName": "Hydroponics Growth Empty Cube",
-    "Name": "Hydroponics Growth Empty Cube",
     "DisplayName": "Empty Hydroponic Cube",
     "Description": "This is a device used for growing plants hydroponically."
   },
@@ -1662,21 +1589,21 @@
     "SaveName": "Hephaestus Signage",
     "Name": "Hephaestus Signage",
     "Description": "This is a sign that can direct you around the Hephaestus.",
-    "CodexCategory": "Hephaestus Decorations"
+    "CodexCategory": "Hephaestus Decoration"
   },
   {
     "StaticPrefabType": "HEPHAESTUS_ANGLED_SHELF_SMALL",
     "SaveName": "Hephaestus Small Angled Shelf",
     "Name": "Small Angled Shelf",
     "Description": "This is a small shelf.",
-    "CodexCategory": "Hephaestus Decorations"
+    "CodexCategory": "Hephaestus Decoration"
   },
   {
     "StaticPrefabType": "HEPHAESTUS_ANGLED_SHELF_LARGE",
     "SaveName": "Hephaestus Large Angled Shelf",
     "Name": "Large Angled Shelf",
     "Description": "This is a large shelf.",
-    "CodexCategory": "Hephaestus Decorations"
+    "CodexCategory": "Hephaestus Decoration"
   },
   {
     "StaticPrefabType": "HEPHAESTUS_FLUID_PIPE_SHORT",
@@ -1702,7 +1629,6 @@
   {
     "StaticPrefabType": "DEAD_XENOID",
     "SaveName": "Dead Xenoid",
-    "Name": "Dead Xenoid",
     "DisplayName": "Fossilized Biped",
     "Description": "This seems to be some kind of fossilized creature.",
     "CodexCategory": "Strange Creature"
@@ -1710,7 +1636,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_SURFACE_0",
     "SaveName": "Asteroid Decor Surface 0",
-    "Name": "Asteroid Decor Surface 0",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1718,7 +1643,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_SURFACE_1",
     "SaveName": "Asteroid Decor Surface 1",
-    "Name": "Asteroid Decor Surface 1",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1726,7 +1650,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_SURFACE_2",
     "SaveName": "Asteroid Decor Surface 2",
-    "Name": "Asteroid Decor Surface 2",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1734,7 +1657,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_SURFACE_3",
     "SaveName": "Asteroid Decor Surface 3",
-    "Name": "Asteroid Decor Surface 3",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1742,7 +1664,6 @@
   {
     "StaticPrefabType": "ASTEROID_DECOR_SURFACE_4",
     "SaveName": "Asteroid Decor Surface 4",
-    "Name": "Asteroid Decor Surface 4",
     "DisplayName": "Rocky Asteroid Outcropping",
     "Description": "This is a rocky outcropping.",
     "CodexCategory": "Asteroid Environmental"
@@ -1764,7 +1685,6 @@
   {
     "StaticPrefabType": "ASTEROID_XENITE_GROWTH_0",
     "SaveName": "Asteroid Xenite Growth 0",
-    "Name": "Asteroid Xenite Growth 0",
     "DisplayName": "Spindly Asteroid Growth",
     "Description": "This is some kind of rocky outcropping that appears to have some kind of organic appendages extending from it, although no living matter can be detected.",
     "CodexCategory": "Asteroid Environmental"
@@ -1772,7 +1692,6 @@
   {
     "StaticPrefabType": "ASTEROID_XENITE_GROWTH_1",
     "SaveName": "Asteroid Xenite Growth 1",
-    "Name": "Asteroid Xenite Growth 1",
     "DisplayName": "Spindly Asteroid Growth",
     "Description": "This is some kind of rocky outcropping that appears to have some kind of organic appendages extending from it, although no living matter can be detected.",
     "CodexCategory": "Asteroid Environmental"
@@ -1780,7 +1699,6 @@
   {
     "StaticPrefabType": "ASTEROID_XENITE_GROWTH_2",
     "SaveName": "Asteroid Xenite Growth 2",
-    "Name": "Asteroid Xenite Growth 2",
     "DisplayName": "Spindly Asteroid Growth",
     "Description": "This is some kind of rocky outcropping that appears to have some kind of organic appendages extending from it, although no living matter can be detected.",
     "CodexCategory": "Asteroid Environmental"
@@ -1788,7 +1706,6 @@
   {
     "StaticPrefabType": "ASTEROID_XENITE_GROWTH_3",
     "SaveName": "Asteroid Xenite Growth 3",
-    "Name": "Asteroid Xenite Growth 3",
     "DisplayName": "Spindly Asteroid Growth",
     "Description": "This is some kind of rocky outcropping that appears to have some kind of organic appendages extending from it, although no living matter can be detected.",
     "CodexCategory": "Asteroid Environmental"
@@ -1796,7 +1713,6 @@
   {
     "StaticPrefabType": "ASTEROID_XENITE_GROWTH_4",
     "SaveName": "Asteroid Xenite Growth 4",
-    "Name": "Asteroid Xenite Growth 4",
     "DisplayName": "Spindly Asteroid Growth",
     "Description": "This is some kind of rocky outcropping that appears to have some kind of organic appendages extending from it, although no living matter can be detected.",
     "CodexCategory": "Asteroid Environmental"
@@ -1804,7 +1720,6 @@
   {
     "StaticPrefabType": "ASTEROID_XENITE_GROWTH_5",
     "SaveName": "Asteroid Xenite Growth 5",
-    "Name": "Asteroid Xenite Growth 5",
     "DisplayName": "Spindly Asteroid Growth",
     "Description": "This is some kind of rocky outcropping that appears to have some kind of organic appendages extending from it, although no living matter can be detected.",
     "CodexCategory": "Asteroid Environmental"
@@ -1833,7 +1748,6 @@
   {
     "StaticPrefabType": "PIONEER_VIEWPORT_LARGE",
     "SaveName": "Large Pioneer Viewport",
-    "Name": "Large Pioneer Viewport",
     "DisplayName": "Large Reinforced Viewport",
     "Description": "This is a large steel and plastic viewport that has been reinforced with durable materials.",
     "CodexCategory": "Human Decoration"
@@ -1855,10 +1769,9 @@
   {
     "StaticPrefabType": "PIONEER_BACKGROUND_VIEWPORT",
     "SaveName": "Pioneer Background Viewport",
-    "Name": "Pioneer Background Viewport",
     "DisplayName": "Reinforced Viewport",
     "Description": "This is a large steel and plastic viewport that has been reinforced with durable materials.",
-    "CodexCategory": "Human Decorations"
+    "CodexCategory": "Human Decoration"
   },
   {
     "StaticPrefabType": "PIONEER_GUARD_RAIL",
@@ -1870,7 +1783,6 @@
   {
     "StaticPrefabType": "PIONEER_ELEVATOR_CEILING_DECOR",
     "SaveName": "Pioneer Elevator Ceiling Decor",
-    "Name": "Pioneer Elevator Ceiling Decor",
     "DisplayName": "Elevator Ceiling Trim",
     "Description": "This is decorative elevator ceiling trim.",
     "CodexCategory": "Human Decoration"
@@ -1880,7 +1792,7 @@
     "SaveName": "Pioneer Bristlecone",
     "Name": "Pioneer Bristlecone",
     "Description": "This is a large Bristlecone Pine Tree. It was brought to this planet as a sapling, but it grew like crazy once the original crew landed.",
-    "CodexCategory": "Human Decorations"
+    "CodexCategory": "Human Decoration"
   },
   {
     "StaticPrefabType": "PIONEER_WALKWAY_EDGE",
@@ -1894,7 +1806,7 @@
     "SaveName": "Pioneer Walkway Section",
     "Name": "Walkway Section",
     "Description": "This is a section of a walkway.",
-    "CodexCategory": "Human Architecture"
+    "CodexCategory": "Human Decoration"
   },
   {
     "StaticPrefabType": "PIONEER_EXTERIOR_EDGE",
@@ -1920,7 +1832,6 @@
   {
     "StaticPrefabType": "PIONEER_CEILING_LAMP",
     "SaveName": "Pioneer Ceiling Lamp",
-    "Name": "Pioneer Ceiling Lamp",
     "DisplayName": "Large Reinforced Ceiling Lamp",
     "Description": "This is a large ceiling lamp made of durable materials.",
     "CodexCategory": "Human Lighting"
@@ -1935,7 +1846,6 @@
   {
     "StaticPrefabType": "PIONEER_CAFE_CEILING_LAMP",
     "SaveName": "Pioneer Cafe Ceiling Lamp",
-    "Name": "Pioneer Cafe Ceiling Lamp",
     "DisplayName": "Large Wooden Ceiling Lamp",
     "Description": "This is a large ceiling lamp made primarily of wood.",
     "CodexCategory": "Human Lighting"
@@ -1943,7 +1853,6 @@
   {
     "StaticPrefabType": "PIONEER_CAFE_BAR",
     "SaveName": "Pioneer Cafe Bar",
-    "Name": "Pioneer Cafe Bar",
     "DisplayName": "Wooden Bar",
     "Description": "A wooden bar.",
     "CodexCategory": "Human Furniture"
@@ -1965,7 +1874,6 @@
   {
     "StaticPrefabType": "PIONEER_CAFE_WINDOW_LARGE",
     "SaveName": "Large Pioneer Cafe Window",
-    "Name": "Large Pioneer Cafe Window",
     "DisplayName": "Large Wooden Window",
     "Description": "This is a large window made of wood and rubber.",
     "CodexCategory": "Human Decoration"
@@ -1973,7 +1881,6 @@
   {
     "StaticPrefabType": "PIONEER_CAFE_WINDOW_SMALL",
     "SaveName": "Small Pioneer Cafe Window",
-    "Name": "Small Pioneer Cafe Window",
     "DisplayName": "Small Wooden Window",
     "Description": "This is a small window made of wood and rubber.",
     "CodexCategory": "Human Decoration"
@@ -1988,7 +1895,6 @@
   {
     "StaticPrefabType": "TECH_WINDOW_ROUND",
     "SaveName": "Round Tech Window",
-    "Name": "Round Tech Window",
     "DisplayName": "Round Reinforced Window",
     "Description": "This is a steel and plastic window that has been reinforced with durable materials.",
     "CodexCategory": "Human Decoration"
@@ -1996,7 +1902,6 @@
   {
     "StaticPrefabType": "TECH_WINDOW_SQUARE",
     "SaveName": "Square Reinforced Window",
-    "Name": "Square Reinforced Window",
     "DisplayName": "Rectangular Reinforced Window",
     "Description": "This is a steel and plastic window that has been reinforced with durable materials.",
     "CodexCategory": "Human Decoration"
@@ -2004,7 +1909,6 @@
   {
     "StaticPrefabType": "TECH_WINDOW_SQUARE_1",
     "SaveName": "Tech Window Square 1",
-    "Name": "Tech Window Square 1",
     "DisplayName": "Wide Reinforced Window",
     "Description": "This is a steel and plastic window that has been reinforced with durable materials.",
     "CodexCategory": "Human Decoration"
@@ -2012,7 +1916,6 @@
   {
     "StaticPrefabType": "TECH_WINDOW_SQUARE_2",
     "SaveName": "Tech Window Square 2",
-    "Name": "Tech Window Square 2",
     "DisplayName": "Small Square Reinforced Window",
     "Description": "This is a steel and plastic window that has been reinforced with durable materials.",
     "CodexCategory": "Human Decoration"
@@ -2020,7 +1923,6 @@
   {
     "StaticPrefabType": "PIONEER_HUB_DISPLAY",
     "SaveName": "Hub Display",
-    "Name": "Hub Display",
     "DisplayName": "Pioneer Hub Display",
     "Description": "This is a computer.",
     "CodexCategory": "Human Furniture"
@@ -2028,7 +1930,6 @@
   {
     "StaticPrefabType": "PIONEER_RUINED_SECTION_0",
     "SaveName": "Pioneer Ruined Section 0",
-    "Name": "Pioneer Ruined Section 0",
     "DisplayName": "Ruined Floor Section",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2043,7 +1944,6 @@
   {
     "StaticPrefabType": "PIONEER_RUINED_SECTION_1",
     "SaveName": "Pioneer Ruined Section 1",
-    "Name": "Pioneer Ruined Section 1",
     "DisplayName": "Ruined Floor Section",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2051,7 +1951,6 @@
   {
     "StaticPrefabType": "PIONEER_RUINED_SECTION_2",
     "SaveName": "Pioneer Ruined Section 2",
-    "Name": "Pioneer Ruined Section 2",
     "DisplayName": "Ruined Floor Section",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2059,7 +1958,6 @@
   {
     "StaticPrefabType": "PIONEER_RUINED_SECTION_3",
     "SaveName": "Pioneer Ruined Section 3",
-    "Name": "Pioneer Ruined Section 3",
     "DisplayName": "Ruined Floor Section",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2067,7 +1965,6 @@
   {
     "StaticPrefabType": "PIONEER_GENERATOR_CORRODED_CEILING_0",
     "SaveName": "Pioneer Generator Corroded Ceiling 0",
-    "Name": "Pioneer Generator Corroded Ceiling 0",
     "DisplayName": "Corroded Ceiling",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2075,7 +1972,6 @@
   {
     "StaticPrefabType": "PIONEER_GENERATOR_CORRODED_CEILING_1",
     "SaveName": "Pioneer Generator Corroded Ceiling 1",
-    "Name": "Pioneer Generator Corroded Ceiling 1",
     "DisplayName": "Corroded Ceiling",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2083,7 +1979,6 @@
   {
     "StaticPrefabType": "PIONEER_GENERATOR_CORRODED_CEILING_2",
     "SaveName": "Pioneer Generator Corroded Ceiling 2",
-    "Name": "Pioneer Generator Corroded Ceiling 2",
     "DisplayName": "Corroded Ceiling",
     "Description": "This is a ruined section of the Pioneer Station.",
     "CodexCategory": "Ruined Human Structure"
@@ -2098,9 +1993,8 @@
   {
     "StaticPrefabType": "PIONEER_ELEVATOR_HATCH",
     "SaveName": "Pioneer Station Elevator Hatch",
-    "Name": "Pioneer Station Elevator Hatch",
     "DisplayName": "Pioneer Elevator Hatch",
-    "Description": "A generator piston.",
+    "Description": "The hatch for the Pioneer Station elevator.",
     "CodexCategory": "Human Technology"
   },
   {
@@ -2113,7 +2007,6 @@
   {
     "StaticPrefabType": "PIONEER_MAIN_DOOR",
     "SaveName": "Pioneer Station Main Door",
-    "Name": "Pioneer Station Main Door",
     "DisplayName": "Pioneer Main Door",
     "Description": "A large door.",
     "CodexCategory": "Human Doors"
@@ -2149,7 +2042,6 @@
   {
     "StaticPrefabType": "PIONEER_GARAGE_DOOR",
     "SaveName": "Pioneer Station Garage Door",
-    "Name": "Pioneer Station Garage Door",
     "DisplayName": "Pioneer Garage Door",
     "Description": "A large door.",
     "CodexCategory": "Human Doors",
@@ -2161,7 +2053,6 @@
   {
     "StaticPrefabType": "VANDALIZED_HANGAR_ACCESS_HATCH",
     "SaveName": "Vandalized Hangar Access Hatch",
-    "Name": "Vandalized Hangar Access Hatch",
     "DisplayName": "Vandalized Hangar Hatch",
     "Description": "This access hatch seems to have been vandalized. It looks like someone sawed the valve off of the top, and it can only be used from below.",
     "CodexCategory": "Human Doors"
@@ -2169,7 +2060,6 @@
   {
     "StaticPrefabType": "MEG_STATION_INSTALLER",
     "SaveName": "MEG Station Encryption Key Installer",
-    "Name": "MEG Station Encryption Key Installer",
     "DisplayName": "MEG Encryption Installer",
     "Description": "This is a MEG tool install station.",
     "CodexCategory": "Human Technology"
@@ -2198,7 +2088,6 @@
   {
     "StaticPrefabType": "XENOSTONE_FUEL_STALK_0",
     "SaveName": "Strange Stalk 0",
-    "Name": "Strange Stalk 0",
     "DisplayName": "Strange Stalk",
     "Description": "This is some kind of strange stalk. It appears to be at least partially organic, but it contains no known materials.",
     "CodexCategory": "Alien Overgrowth"
@@ -2241,7 +2130,6 @@
   {
     "StaticPrefabType": "XENOSTONE_CRAWLER_SPAWNER_0",
     "SaveName": "Crystal Growth 0",
-    "Name": "Crystal Growth 0",
     "DisplayName": "Crystal Growth",
     "Description": "This is some sort of crystal growth. It seems to either attract or produce spiked creatures.",
     "CodexCategory": "Alien Overgrowth"
@@ -2249,7 +2137,6 @@
   {
     "StaticPrefabType": "XENOSTONE_CRAWLER_SPAWNER_1",
     "SaveName": "Crystal Growth 1",
-    "Name": "Crystal Growth 1",
     "DisplayName": "Crystal Growth",
     "Description": "This is some sort of crystal growth. It seems to either attract or produce spiked creatures.",
     "CodexCategory": "Alien Overgrowth"
@@ -2257,7 +2144,6 @@
   {
     "StaticPrefabType": "XENOSTONE_CRAWLER_SPAWNER_2",
     "SaveName": "Crystal Growth 2",
-    "Name": "Crystal Growth 2",
     "DisplayName": "Crystal Growth",
     "Description": "This is some sort of crystal growth. It seems to either attract or produce spiked creatures.",
     "CodexCategory": "Alien Overgrowth"
@@ -2316,35 +2202,35 @@
     "SaveName": "Brick Oven",
     "Name": "Brick Oven",
     "Description": "A simple brick oven used for cooking. Its design is more fuel efficient than a campfire and it cooks food faster.",
-    "CodexCategory": "Metal Refining"
+    "CodexCategory": "Cooking"
   },
   {
     "StaticPrefabType": "IRON_STOVE",
     "SaveName": "Iron Stove",
     "Name": "Iron Stove",
     "Description": "A well constructed iron stove that can cook delicious food if you use delicious ingredients and don't screw it up.",
-    "CodexCategory": "Metal Refining"
+    "CodexCategory": "Cooking"
   },
   {
     "StaticPrefabType": "KITCHENETTE",
     "SaveName": "Kitchenette",
     "Name": "Kitchenette",
     "Description": "A high-tech set of kitchen gadgets and utensils with induction heating elements. Runs on battery power.",
-    "CodexCategory": "Metal Refining"
+    "CodexCategory": "Cooking"
   },
   {
     "StaticPrefabType": "CHEMISTRY_BENCH",
     "SaveName": "Chemistry Bench",
     "Name": "Chemistry Bench",
     "Description": "A collection of basic chemistry tools that can be used to produce many materials through chemical processes.",
-    "CodexCategory": "Metal Refining"
+    "CodexCategory": "Chemistry"
   },
   {
     "StaticPrefabType": "CHEMISTRY_LAB",
     "SaveName": "Chemistry Lab",
     "Name": "Chemistry Lab",
     "Description": "A collection of advanced chemistry tools that can be used to produce many materials through chemical processes.",
-    "CodexCategory": "Metal Refining"
+    "CodexCategory": "Chemistry"
   },
   {
     "StaticPrefabType": "DROP_HAMMER",
@@ -2379,20 +2265,18 @@
     "SaveName": "Strange Round Statue",
     "Name": "Strange Round Statue",
     "Description": "Presumably this is some kind of alien decoration.",
-    "CodexCategory": "Alien Decor"
+    "CodexCategory": "Alien Decoration"
   },
   {
     "StaticPrefabType": "XENOID_TRAVEL_NODE",
     "SaveName": "Xenoid Travel Node",
-    "Name": "Xenoid Travel Node",
     "DisplayName": "Large Xenoid Machine",
     "Description": "This structure appears to be some kind of large, ornate decoration.",
-    "CodexCategory": "Alien Decor"
+    "CodexCategory": "Alien Decoration"
   },
   {
     "StaticPrefabType": "XENOID_ARCHIVE_0",
     "SaveName": "Xenoid Archive 0",
-    "Name": "Xenoid Archive 0",
     "DisplayName": "Xenoid Archive",
     "Description": "A large xenoid device.",
     "CodexCategory": "Alien Technology"
@@ -2400,7 +2284,6 @@
   {
     "StaticPrefabType": "XENOID_ARCHIVE_1",
     "SaveName": "Xenoid Archive 1",
-    "Name": "Xenoid Archive 1",
     "DisplayName": "Xenoid Archive",
     "Description": "A large xenoid device.",
     "CodexCategory": "Alien Technology"
@@ -2408,7 +2291,6 @@
   {
     "StaticPrefabType": "XENOID_ARCHIVE_2",
     "SaveName": "Xenoid Archive 2",
-    "Name": "Xenoid Archive 2",
     "DisplayName": "Xenoid Archive",
     "Description": "A large xenoid device.",
     "CodexCategory": "Alien Technology"
@@ -2430,7 +2312,6 @@
   {
     "StaticPrefabType": "XENOID_CARRIER_REFRESHMENT_POWDER_XENOSTONE",
     "SaveName": "Carrier Refreshment Powder Xenostone",
-    "Name": "Carrier Refreshment Powder Xenostone",
     "DisplayName": "Strange Powder",
     "Description": "This is some kind of alien container full of a strange, refreshing smelling powder.",
     "CodexCategory": "Alien Technology"
@@ -2494,7 +2375,6 @@
   {
     "StaticPrefabType": "XENOSTONE_TABLE_LARGE",
     "SaveName": "Xenostone Table Large",
-    "Name": "Xenostone Table Large",
     "DisplayName": "Large Xenostone Table",
     "Description": "A large xenostone table.",
     "CodexCategory": "Alien Furniture"
@@ -2505,5 +2385,12 @@
     "Name": "Hangar Airlock Door",
     "Description": "That is a large airlock door.",
     "CodexCategory": "Doors"
+  },
+  {
+    "StaticPrefabType": "CRAFTED_PIONEER_MAIN_DOOR",
+    "SaveName": "Crafted Pioneer Station Main Door",
+    "DisplayName": "Pioneer Main Door",
+    "Description": "A large door.",
+    "CodexCategory": "Human Doors"
   }
 ]

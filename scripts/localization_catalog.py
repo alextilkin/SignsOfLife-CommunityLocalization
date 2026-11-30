@@ -28,7 +28,12 @@ PROSE_TABLES = {
         "StaticPrefabType",
         ("Name", "DisplayName", "Description", "CodexCategory", "TooltipNameOverride"),
     ),
-    "DatapadTextData.json": ("ID", ("Title", "Category", "Text")),
+    "DatapadTextData.json": ("ID", ("Title", "Category", "Text", "ClueHeader", "ClueLineFormat")),
+}
+_PROSE_MAPS = {
+    "InventoryItemData.json": ("Templates",),
+    "StaticPrefabRegistrationData.json": ("DescriptionsByState", "SpecificTooltips"),
+    "DatapadTextData.json": ("ClueLandmarks",),
 }
 TABLES = UI_TABLES + ("DialogLocalization.json",) + tuple(PROSE_TABLES) + (
     "ArmorSetData.json", "RecipeLocalization.json", "TileLocalization.json",
@@ -156,10 +161,7 @@ def _validate_prose_shapes(table: str, data: Any) -> None:
         for row in _rows(value, label):
             for name in names:
                 _text(row, name, label)
-            maps = ("Templates",) if table == "InventoryItemData.json" else (
-                ("DescriptionsByState", "SpecificTooltips") if table == "StaticPrefabRegistrationData.json" else ()
-            )
-            for name in maps:
+            for name in _PROSE_MAPS.get(table, ()):
                 nested = row.get(name)
                 if nested is None:
                     continue
@@ -230,11 +232,7 @@ def fields_for_table(table: str, data: Any) -> dict[Address, str]:
         for ident, row in keyed_rows(data, key, numeric=table in _NUMERIC_TABLES,
                                      item=table in _ITEM_TABLES):
             scalars(row, ident, names)
-            maps = ("Templates",) if table == "InventoryItemData.json" else (
-                ("DescriptionsByState", "SpecificTooltips")
-                if table == "StaticPrefabRegistrationData.json" else ()
-            )
-            for name in maps:
+            for name in _PROSE_MAPS.get(table, ()):
                 nested = row.get(name, {})
                 if nested is None:
                     continue

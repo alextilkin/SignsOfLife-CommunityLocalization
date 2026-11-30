@@ -213,6 +213,42 @@ class ContributorCheckTests(unittest.TestCase):
                 self.assertNotEqual(0, result.returncode)
                 self.assertIn("tokens", result.stderr)
 
+    def test_datapad_clues_count_toward_coverage_and_keep_tokens_and_keys(self):
+        filename = "DatapadTextData.json"
+        english = self.repo / "english" / "Config" / filename
+        overlay = self.locale_ui.with_name(filename)
+        english.write_text(json.dumps([{
+            "ID": 79,
+            "ClueHeader": "SOURCE_HEADER",
+            "ClueLineFormat": "- {1}: {0}",
+            "ClueLandmarks": {"locker": "SOURCE_LANDMARK"},
+        }]), encoding="utf-8")
+        translated = {
+            "ID": 79,
+            "ClueHeader": "LOCALE_HEADER",
+            "ClueLineFormat": "{0} / {1}",
+            "ClueLandmarks": {"locker": "LOCALE_LANDMARK"},
+        }
+        overlay.write_text(json.dumps([translated]), encoding="utf-8")
+        result = self.run_check()
+        self.assertEqual(0, result.returncode, result.stderr)
+        measured = json.loads((self.repo / "coverage.json").read_text(encoding="utf-8"))
+        table = measured["locales"][0]["tables"][filename]
+        self.assertEqual(3, table["total"])
+        self.assertEqual(3, table["translated"])
+
+        invalid = (
+            ({**translated, "ClueLineFormat": "{1}"}, "ClueLineFormat has missing"),
+            ({**translated, "ClueLandmarks": {"renamed": "LOCALE_LANDMARK"}},
+             "unknown field ClueLandmarks.renamed"),
+        )
+        for row, error in invalid:
+            with self.subTest(error=error):
+                overlay.write_text(json.dumps([row]), encoding="utf-8")
+                result = self.run_check()
+                self.assertNotEqual(0, result.returncode)
+                self.assertIn(error, result.stderr)
+
     def write_inventory(self, english, overlay):
         for relative, rows in (("english", english), ("locales/test", overlay)):
             (self.repo / relative / "Config" / "InventoryItemData.json").write_text(

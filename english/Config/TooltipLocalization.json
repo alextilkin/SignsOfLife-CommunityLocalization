@@ -52,6 +52,10 @@
     "Text": "Scroll Slots - Automatically filled by items in your inventory. You can scroll through the items in a category with your mousewheel."
   },
   {
+    "ID": "tooltip.SCROLL_SLOTS.radial",
+    "Text": "Items in your inventory fill these slots by category. Use a category's radial menu to choose an item."
+  },
+  {
     "ID": "tooltip.SCROLL_SLOTS.manual",
     "Text": "Manual Hotbar - Drag items here to fill slots. Select a slot to equip its item. Drag an item off the bar to clear its slot."
   },
@@ -282,6 +286,10 @@
   {
     "ID": "tooltip.CONTAINER_LOOT_ALL",
     "Text": "Takes all the items from a container into your inventory."
+  },
+  {
+    "ID": "tooltip.INVENTORY_STACK_NEARBY",
+    "Text": "Stack to Nearby Chests"
   },
   {
     "ID": "tooltip.SWAP_BUTTON",
